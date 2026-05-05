@@ -1,0 +1,104 @@
+{
+  "FR_I_no_contrastive": {
+    "accuracy": 0.42933333333333334,
+    "total": 750,
+    "correct": 322,
+    "rel_stats": {
+      "biological_process_involves_gene_product": {
+        "c": 15,
+        "t": 75
+      },
+      "gene_plays_role_in_process": {
+        "c": 20,
+        "t": 85
+      },
+      "is_primary_anatomic_site_of_disease": {
+        "c": 37,
+        "t": 85
+      },
+      "gene_found_in_organism": {
+        "c": 81,
+        "t": 85
+      },
+      "occurs_in": {
+        "c": 22,
+        "t": 55
+      },
+      "classified_as": {
+        "c": 7,
+        "t": 60
+      },
+      "inheritance_type_of": {
+        "c": 74,
+        "t": 90
+      },
+      "ingredient_of": {
+        "c": 29,
+        "t": 85
+      },
+      "causative_agent_of": {
+        "c": 33,
+        "t": 80
+      },
+      "is_normal_tissue_origin_of_disease": {
+        "c": 4,
+        "t": 50
+      }
+    },
+    "train_time": 109.47481060028076,
+    "eval_time": 4.940375089645386,
+    "best_query_acc": 0.5600000023841858,
+    "num_relations": 10
+  },
+  "FR_II_with_contrastive": {
+    "accuracy": 0.4106666666666667,
+    "total": 750,
+    "correct": 308,
+    "rel_stats": {
+      "biological_process_involves_gene_product": {
+        "c": 6,
+        "t": 75
+      },
+      "gene_plays_role_in_process": {
+        "c": 10,
+        "t": 55
+      },
+      "is_primary_anatomic_site_of_disease": {
+        "c": 12,
+        "t": 90
+      },
+      "gene_found_in_organism": {
+        "c": 72,
+        "t": 75
+      },
+      "occurs_in": {
+        "c": 54,
+        "t": 85
+      },
+      "classified_as": {
+        "c": 15,
+        "t": 80
+      },
+      "inheritance_type_of": {
+        "c": 54,
+        "t": 75
+      },
+      "ingredient_of": {
+        "c": 53,
+        "t": 90
+      },
+      "causative_agent_of": {
+        "c": 31,
+        "t": 80
+      },
+      "is_normal_tissue_origin_of_disease": {
+        "c": 1,
+        "t": 45
+      }
+    },
+    "train_time": 107.53489112854004,
+    "eval_time": 4.942864418029785,
+    "best_query_acc": 0.7200000286102295,
+    "num_relations": 10
+  }
+}

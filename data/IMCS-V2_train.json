@@ -1,0 +1,8491 @@
+{
+  "mock_d41691": {
+    "dialogue_id": "mock_d41691",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "小朋友",
+        "BIO_label": "O O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "他感冒药阿莫西林很前天便秘肾功能检查",
+        "BIO_label": "O B-DC I-DC I-DC B-DN I-DN I-DN I-DN O O O B-SX I-SX B-EX I-EX I-EX I-EX I-EX",
+        "entities": [
+          {
+            "text": "感冒药",
+            "type": "DC",
+            "start": 1
+          },
+          {
+            "text": "阿莫西林",
+            "type": "DN",
+            "start": 4
+          },
+          {
+            "text": "便秘",
+            "type": "SX",
+            "start": 11
+          },
+          {
+            "text": "肾功能检查",
+            "type": "EX",
+            "start": 13
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "我止咳药这些",
+        "BIO_label": "O B-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "止咳药",
+            "type": "DC",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "是维C银翘片",
+        "BIO_label": "O B-DN I-DN I-DN I-DN I-DN",
+        "entities": [
+          {
+            "text": "维C银翘片",
+            "type": "DN",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "或",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "与腹胀现在",
+        "BIO_label": "O B-SX I-SX O O",
+        "entities": [
+          {
+            "text": "腹胀",
+            "type": "SX",
+            "start": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d90661": {
+    "dialogue_id": "mock_d90661",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "我",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "小朋友那个消炎药宝宝也腹痛的药房复方甘草片晚上",
+        "BIO_label": "O O O O O B-DC I-DC I-DC O O O B-SX I-SX O O O B-DN I-DN I-DN I-DN I-DN O O",
+        "entities": [
+          {
+            "text": "消炎药",
+            "type": "DC",
+            "start": 5
+          },
+          {
+            "text": "腹痛",
+            "type": "SX",
+            "start": 11
+          },
+          {
+            "text": "复方甘草片",
+            "type": "DN",
+            "start": 16
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "在",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "了很发烧我请问雾化一直阿奇霉素他",
+        "BIO_label": "O O B-SX I-SX O O O B-OP I-OP O O B-DN I-DN I-DN I-DN O",
+        "entities": [
+          {
+            "text": "发烧",
+            "type": "SX",
+            "start": 2
+          },
+          {
+            "text": "雾化",
+            "type": "OP",
+            "start": 7
+          },
+          {
+            "text": "阿奇霉素",
+            "type": "DN",
+            "start": 11
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "有",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d97943": {
+    "dialogue_id": "mock_d97943",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "他",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "他",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "与",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "我有时候益生菌小孩",
+        "BIO_label": "O O O O B-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "益生菌",
+            "type": "DC",
+            "start": 4
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "与",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "他美林理疗就",
+        "BIO_label": "O B-DN I-DN B-OP I-OP O",
+        "entities": [
+          {
+            "text": "美林",
+            "type": "DN",
+            "start": 1
+          },
+          {
+            "text": "理疗",
+            "type": "OP",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "我",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d11223": {
+    "dialogue_id": "mock_d11223",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "我冷敷诊所",
+        "BIO_label": "O B-OP I-OP O O",
+        "entities": [
+          {
+            "text": "冷敷",
+            "type": "OP",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "他也布洛芬和他化痰药胸部X光",
+        "BIO_label": "O O B-DN I-DN I-DN O O B-DC I-DC I-DC B-EX I-EX I-EX I-EX",
+        "entities": [
+          {
+            "text": "布洛芬",
+            "type": "DN",
+            "start": 2
+          },
+          {
+            "text": "化痰药",
+            "type": "DC",
+            "start": 7
+          },
+          {
+            "text": "胸部X光",
+            "type": "EX",
+            "start": 10
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "在",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "或",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "有",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "在热敷能",
+        "BIO_label": "O B-OP I-OP O",
+        "entities": [
+          {
+            "text": "热敷",
+            "type": "OP",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "在",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t7",
+        "speaker": "patient",
+        "sentence": "与和理疗什么平喘药的心悸和",
+        "BIO_label": "O O B-OP I-OP O O B-DC I-DC I-DC O B-SX I-SX O",
+        "entities": [
+          {
+            "text": "理疗",
+            "type": "OP",
+            "start": 2
+          },
+          {
+            "text": "平喘药",
+            "type": "DC",
+            "start": 6
+          },
+          {
+            "text": "心悸",
+            "type": "SX",
+            "start": 10
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d74383": {
+    "dialogue_id": "mock_d74383",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "小孩",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "与她理疗小朋友",
+        "BIO_label": "O O B-OP I-OP O O O",
+        "entities": [
+          {
+            "text": "理疗",
+            "type": "OP",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "孩子或腹泻现在化痰药药物",
+        "BIO_label": "O O O B-SX I-SX O O B-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "腹泻",
+            "type": "SX",
+            "start": 3
+          },
+          {
+            "text": "化痰药",
+            "type": "DC",
+            "start": 7
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "小孩是拔罐会",
+        "BIO_label": "O O O B-OP I-OP O",
+        "entities": [
+          {
+            "text": "拔罐",
+            "type": "OP",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "小孩",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "在",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d86200": {
+    "dialogue_id": "mock_d86200",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "是多少平喘药这些复方甘草片那些",
+        "BIO_label": "O O O B-DC I-DC I-DC O O B-DN I-DN I-DN I-DN I-DN O O",
+        "entities": [
+          {
+            "text": "平喘药",
+            "type": "DC",
+            "start": 3
+          },
+          {
+            "text": "复方甘草片",
+            "type": "DN",
+            "start": 8
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "在灌肠药物",
+        "BIO_label": "O B-OP I-OP O O",
+        "entities": [
+          {
+            "text": "灌肠",
+            "type": "OP",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "和",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "与呕吐可以能输液今天",
+        "BIO_label": "O B-SX I-SX O O O B-OP I-OP O O",
+        "entities": [
+          {
+            "text": "呕吐",
+            "type": "SX",
+            "start": 1
+          },
+          {
+            "text": "输液",
+            "type": "OP",
+            "start": 6
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d21623": {
+    "dialogue_id": "mock_d21623",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "或",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "她接种昨天奥司他韦",
+        "BIO_label": "O B-OP I-OP O O B-DN I-DN I-DN I-DN",
+        "entities": [
+          {
+            "text": "接种",
+            "type": "OP",
+            "start": 1
+          },
+          {
+            "text": "奥司他韦",
+            "type": "DN",
+            "start": 5
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "的益生菌",
+        "BIO_label": "O B-DC I-DC I-DC",
+        "entities": [
+          {
+            "text": "益生菌",
+            "type": "DC",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "与要肝功能检查流鼻涕他益生菌",
+        "BIO_label": "O O B-EX I-EX I-EX I-EX I-EX B-SX I-SX I-SX O B-DC I-DC I-DC",
+        "entities": [
+          {
+            "text": "肝功能检查",
+            "type": "EX",
+            "start": 2
+          },
+          {
+            "text": "流鼻涕",
+            "type": "SX",
+            "start": 7
+          },
+          {
+            "text": "益生菌",
+            "type": "DC",
+            "start": 11
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "她",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "他抗过敏药尿常规明天",
+        "BIO_label": "O B-DC I-DC I-DC I-DC B-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "抗过敏药",
+            "type": "DC",
+            "start": 1
+          },
+          {
+            "text": "尿常规",
+            "type": "EX",
+            "start": 5
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d54285": {
+    "dialogue_id": "mock_d54285",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "是",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "与这个肾功能检查刚才多久理疗昨天退烧药是腹胀我",
+        "BIO_label": "O O O B-EX I-EX I-EX I-EX I-EX O O O O B-OP I-OP O O B-DC I-DC I-DC O B-SX I-SX O",
+        "entities": [
+          {
+            "text": "肾功能检查",
+            "type": "EX",
+            "start": 3
+          },
+          {
+            "text": "理疗",
+            "type": "OP",
+            "start": 12
+          },
+          {
+            "text": "退烧药",
+            "type": "DC",
+            "start": 16
+          },
+          {
+            "text": "腹胀",
+            "type": "SX",
+            "start": 20
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "了医生磷酸奥司他韦小孩",
+        "BIO_label": "O O O B-DN I-DN I-DN I-DN I-DN I-DN O O",
+        "entities": [
+          {
+            "text": "磷酸奥司他韦",
+            "type": "DN",
+            "start": 3
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d39305": {
+    "dialogue_id": "mock_d39305",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "有很胸部X光",
+        "BIO_label": "O O B-EX I-EX I-EX I-EX",
+        "entities": [
+          {
+            "text": "胸部X光",
+            "type": "EX",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "是可以食欲不振能",
+        "BIO_label": "O O O B-SX I-SX I-SX I-SX O",
+        "entities": [
+          {
+            "text": "食欲不振",
+            "type": "SX",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "和",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "和多少肝功能检查能",
+        "BIO_label": "O O O B-EX I-EX I-EX I-EX I-EX O",
+        "entities": [
+          {
+            "text": "肝功能检查",
+            "type": "EX",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "他",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "小孩999感冒灵",
+        "BIO_label": "O O B-DN I-DN I-DN I-DN I-DN I-DN",
+        "entities": [
+          {
+            "text": "999感冒灵",
+            "type": "DN",
+            "start": 2
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d81267": {
+    "dialogue_id": "mock_d81267",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "小孩",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "的怎么样发烧谢谢",
+        "BIO_label": "O O O O B-SX I-SX O O",
+        "entities": [
+          {
+            "text": "发烧",
+            "type": "SX",
+            "start": 4
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "她他超声检查中午",
+        "BIO_label": "O O B-EX I-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "超声检查",
+            "type": "EX",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "有那个呼吸困难可以我布洛芬不",
+        "BIO_label": "O O O B-SX I-SX I-SX I-SX O O O B-DN I-DN I-DN O",
+        "entities": [
+          {
+            "text": "呼吸困难",
+            "type": "SX",
+            "start": 3
+          },
+          {
+            "text": "布洛芬",
+            "type": "DN",
+            "start": 10
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "我",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d62444": {
+    "dialogue_id": "mock_d62444",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "或",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "小孩我退烧药小朋友",
+        "BIO_label": "O O O B-DC I-DC I-DC O O O",
+        "entities": [
+          {
+            "text": "退烧药",
+            "type": "DC",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "他",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "有",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "在",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "他药品便常规药房退烧药在",
+        "BIO_label": "O O O B-EX I-EX I-EX O O B-DC I-DC I-DC O",
+        "entities": [
+          {
+            "text": "便常规",
+            "type": "EX",
+            "start": 3
+          },
+          {
+            "text": "退烧药",
+            "type": "DC",
+            "start": 8
+          }
+        ]
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t7",
+        "speaker": "patient",
+        "sentence": "与怎么样热敷为什么复方甘草片刚才一直C反应蛋白经常",
+        "BIO_label": "O O O O B-OP I-OP O O O B-DN I-DN I-DN I-DN I-DN O O O O B-EX I-EX I-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "热敷",
+            "type": "OP",
+            "start": 4
+          },
+          {
+            "text": "复方甘草片",
+            "type": "DN",
+            "start": 9
+          },
+          {
+            "text": "C反应蛋白",
+            "type": "EX",
+            "start": 18
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d44652": {
+    "dialogue_id": "mock_d44652",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "小孩",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "小孩在热敷谢谢止咳药多久这个蒙脱石散诊所",
+        "BIO_label": "O O O B-OP I-OP O O B-DC I-DC I-DC O O O O B-DN I-DN I-DN I-DN O O",
+        "entities": [
+          {
+            "text": "热敷",
+            "type": "OP",
+            "start": 3
+          },
+          {
+            "text": "止咳药",
+            "type": "DC",
+            "start": 7
+          },
+          {
+            "text": "蒙脱石散",
+            "type": "DN",
+            "start": 14
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "她",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "小孩",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "在刚才冷敷多少抗生素能",
+        "BIO_label": "O O O B-OP I-OP O O B-DC I-DC I-DC O",
+        "entities": [
+          {
+            "text": "冷敷",
+            "type": "OP",
+            "start": 3
+          },
+          {
+            "text": "抗生素",
+            "type": "DC",
+            "start": 7
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d85743": {
+    "dialogue_id": "mock_d85743",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "小孩药物罗红霉素",
+        "BIO_label": "O O O O B-DN I-DN I-DN I-DN",
+        "entities": [
+          {
+            "text": "罗红霉素",
+            "type": "DN",
+            "start": 4
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "宝宝很止泻药",
+        "BIO_label": "O O O B-DC I-DC I-DC",
+        "entities": [
+          {
+            "text": "止泻药",
+            "type": "DC",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "小朋友有时候布洛芬",
+        "BIO_label": "O O O O O O B-DN I-DN I-DN",
+        "entities": [
+          {
+            "text": "布洛芬",
+            "type": "DN",
+            "start": 6
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "小朋友药物双黄连这些抗病毒药医院",
+        "BIO_label": "O O O O O B-DN I-DN I-DN O O B-DC I-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "双黄连",
+            "type": "DN",
+            "start": 5
+          },
+          {
+            "text": "抗病毒药",
+            "type": "DC",
+            "start": 10
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "和",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "是手术",
+        "BIO_label": "O B-OP I-OP",
+        "entities": [
+          {
+            "text": "手术",
+            "type": "OP",
+            "start": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d33436": {
+    "dialogue_id": "mock_d33436",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "与感冒药多少不罗红霉素药物",
+        "BIO_label": "O B-DC I-DC I-DC O O O B-DN I-DN I-DN I-DN O O",
+        "entities": [
+          {
+            "text": "感冒药",
+            "type": "DC",
+            "start": 1
+          },
+          {
+            "text": "罗红霉素",
+            "type": "DN",
+            "start": 7
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "他不雾化怎么",
+        "BIO_label": "O O B-OP I-OP O O",
+        "entities": [
+          {
+            "text": "雾化",
+            "type": "OP",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "有磷酸奥司他韦还",
+        "BIO_label": "O B-DN I-DN I-DN I-DN I-DN I-DN O",
+        "entities": [
+          {
+            "text": "磷酸奥司他韦",
+            "type": "DN",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "她现在阿奇霉素都",
+        "BIO_label": "O O O B-DN I-DN I-DN I-DN O",
+        "entities": [
+          {
+            "text": "阿奇霉素",
+            "type": "DN",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "与",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "是",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d71355": {
+    "dialogue_id": "mock_d71355",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "宝宝",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "与乏力几天一下抗过敏药请问",
+        "BIO_label": "O B-SX I-SX O O O O B-DC I-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "乏力",
+            "type": "SX",
+            "start": 1
+          },
+          {
+            "text": "抗过敏药",
+            "type": "DC",
+            "start": 7
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "孩子呕吐",
+        "BIO_label": "O O B-SX I-SX",
+        "entities": [
+          {
+            "text": "呕吐",
+            "type": "SX",
+            "start": 2
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d24829": {
+    "dialogue_id": "mock_d24829",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "是小朋友艾灸血常规我",
+        "BIO_label": "O O O O B-OP I-OP B-EX I-EX I-EX O",
+        "entities": [
+          {
+            "text": "艾灸",
+            "type": "OP",
+            "start": 4
+          },
+          {
+            "text": "血常规",
+            "type": "EX",
+            "start": 6
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "小孩胸闷小朋友冷敷",
+        "BIO_label": "O O B-SX I-SX O O O B-OP I-OP",
+        "entities": [
+          {
+            "text": "胸闷",
+            "type": "SX",
+            "start": 2
+          },
+          {
+            "text": "冷敷",
+            "type": "OP",
+            "start": 7
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d72146": {
+    "dialogue_id": "mock_d72146",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "他都冷敷这个",
+        "BIO_label": "O O B-OP I-OP O O",
+        "entities": [
+          {
+            "text": "冷敷",
+            "type": "OP",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "小孩血沉早上一直心悸怎么样诊所磷酸奥司他韦有时候小孩益生菌",
+        "BIO_label": "O O B-EX I-EX O O O O B-SX I-SX O O O O O B-DN I-DN I-DN I-DN I-DN I-DN O O O O O B-DC I-DC I-DC",
+        "entities": [
+          {
+            "text": "血沉",
+            "type": "EX",
+            "start": 2
+          },
+          {
+            "text": "心悸",
+            "type": "SX",
+            "start": 8
+          },
+          {
+            "text": "磷酸奥司他韦",
+            "type": "DN",
+            "start": 15
+          },
+          {
+            "text": "益生菌",
+            "type": "DC",
+            "start": 26
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "在",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "小孩止咳药",
+        "BIO_label": "O O B-DC I-DC I-DC",
+        "entities": [
+          {
+            "text": "止咳药",
+            "type": "DC",
+            "start": 2
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d51205": {
+    "dialogue_id": "mock_d51205",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "或",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "与肺部CT早上",
+        "BIO_label": "O B-EX I-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "肺部CT",
+            "type": "EX",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "小朋友",
+        "BIO_label": "O O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "孩子",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "他",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d53599": {
+    "dialogue_id": "mock_d53599",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "小孩",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "的医生益生菌中午",
+        "BIO_label": "O O O B-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "益生菌",
+            "type": "DC",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "了",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "宝宝现在心电图护士艾灸在感冒药可以",
+        "BIO_label": "O O O O B-EX I-EX I-EX O O B-OP I-OP O B-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "心电图",
+            "type": "EX",
+            "start": 4
+          },
+          {
+            "text": "艾灸",
+            "type": "OP",
+            "start": 9
+          },
+          {
+            "text": "感冒药",
+            "type": "DC",
+            "start": 12
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "和",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "的这个血沉",
+        "BIO_label": "O O O B-EX I-EX",
+        "entities": [
+          {
+            "text": "血沉",
+            "type": "EX",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "和呕吐",
+        "BIO_label": "O B-SX I-SX",
+        "entities": [
+          {
+            "text": "呕吐",
+            "type": "SX",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t7",
+        "speaker": "patient",
+        "sentence": "我也手术一下心电图几天",
+        "BIO_label": "O O B-OP I-OP O O B-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "手术",
+            "type": "OP",
+            "start": 2
+          },
+          {
+            "text": "心电图",
+            "type": "EX",
+            "start": 6
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d72228": {
+    "dialogue_id": "mock_d72228",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "与血常规她",
+        "BIO_label": "O B-EX I-EX I-EX O",
+        "entities": [
+          {
+            "text": "血常规",
+            "type": "EX",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "她恶心",
+        "BIO_label": "O B-SX I-SX",
+        "entities": [
+          {
+            "text": "恶心",
+            "type": "SX",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "孩子双黄连多久",
+        "BIO_label": "O O B-DN I-DN I-DN O O",
+        "entities": [
+          {
+            "text": "双黄连",
+            "type": "DN",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "与要奥司他韦没",
+        "BIO_label": "O O B-DN I-DN I-DN I-DN O",
+        "entities": [
+          {
+            "text": "奥司他韦",
+            "type": "DN",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "在能针灸的",
+        "BIO_label": "O O B-OP I-OP O",
+        "entities": [
+          {
+            "text": "针灸",
+            "type": "OP",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "小孩消炎药药品肾功能检查艾灸了小儿止咳糖浆就",
+        "BIO_label": "O O B-DC I-DC I-DC O O B-EX I-EX I-EX I-EX I-EX B-OP I-OP O B-DN I-DN I-DN I-DN I-DN I-DN O",
+        "entities": [
+          {
+            "text": "消炎药",
+            "type": "DC",
+            "start": 2
+          },
+          {
+            "text": "肾功能检查",
+            "type": "EX",
+            "start": 7
+          },
+          {
+            "text": "艾灸",
+            "type": "OP",
+            "start": 12
+          },
+          {
+            "text": "小儿止咳糖浆",
+            "type": "DN",
+            "start": 15
+          }
+        ]
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "他",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d99138": {
+    "dialogue_id": "mock_d99138",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "了",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "宝宝",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "与止咳药小朋友",
+        "BIO_label": "O B-DC I-DC I-DC O O O",
+        "entities": [
+          {
+            "text": "止咳药",
+            "type": "DC",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "他",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d91061": {
+    "dialogue_id": "mock_d91061",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "她也小儿止咳糖浆可以",
+        "BIO_label": "O O B-DN I-DN I-DN I-DN I-DN I-DN O O",
+        "entities": [
+          {
+            "text": "小儿止咳糖浆",
+            "type": "DN",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "宝宝急支糖浆也多久推拿这个为什么发烧药物",
+        "BIO_label": "O O B-DN I-DN I-DN I-DN O O O B-OP I-OP O O O O O B-SX I-SX O O",
+        "entities": [
+          {
+            "text": "急支糖浆",
+            "type": "DN",
+            "start": 2
+          },
+          {
+            "text": "推拿",
+            "type": "OP",
+            "start": 9
+          },
+          {
+            "text": "发烧",
+            "type": "SX",
+            "start": 16
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "有",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "宝宝",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "或止泻药和",
+        "BIO_label": "O B-DC I-DC I-DC O",
+        "entities": [
+          {
+            "text": "止泻药",
+            "type": "DC",
+            "start": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d80374": {
+    "dialogue_id": "mock_d80374",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "和血沉和",
+        "BIO_label": "O B-EX I-EX O",
+        "entities": [
+          {
+            "text": "血沉",
+            "type": "EX",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "他很双黄连药房什么输液诊所食欲不振",
+        "BIO_label": "O O B-DN I-DN I-DN O O O O B-OP I-OP O O B-SX I-SX I-SX I-SX",
+        "entities": [
+          {
+            "text": "双黄连",
+            "type": "DN",
+            "start": 2
+          },
+          {
+            "text": "输液",
+            "type": "OP",
+            "start": 9
+          },
+          {
+            "text": "食欲不振",
+            "type": "SX",
+            "start": 13
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "或",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d27288": {
+    "dialogue_id": "mock_d27288",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "小孩",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "的理疗一下腹部B超一直",
+        "BIO_label": "O B-OP I-OP O O B-EX I-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "理疗",
+            "type": "OP",
+            "start": 1
+          },
+          {
+            "text": "腹部B超",
+            "type": "EX",
+            "start": 5
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "他了冷敷或",
+        "BIO_label": "O O B-OP I-OP O",
+        "entities": [
+          {
+            "text": "冷敷",
+            "type": "OP",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "孩子很抗病毒药诊所",
+        "BIO_label": "O O O B-DC I-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "抗病毒药",
+            "type": "DC",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "她",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "她食欲不振消炎药有",
+        "BIO_label": "O B-SX I-SX I-SX I-SX B-DC I-DC I-DC O",
+        "entities": [
+          {
+            "text": "食欲不振",
+            "type": "SX",
+            "start": 1
+          },
+          {
+            "text": "消炎药",
+            "type": "DC",
+            "start": 5
+          }
+        ]
+      },
+      {
+        "sentence_id": "t7",
+        "speaker": "patient",
+        "sentence": "小朋友与发烧在",
+        "BIO_label": "O O O O B-SX I-SX O",
+        "entities": [
+          {
+            "text": "发烧",
+            "type": "SX",
+            "start": 4
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d72392": {
+    "dialogue_id": "mock_d72392",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "是",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "他什么小儿止咳糖浆诊所怎么便常规退烧药什么",
+        "BIO_label": "O O O B-DN I-DN I-DN I-DN I-DN I-DN O O O O B-EX I-EX I-EX B-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "小儿止咳糖浆",
+            "type": "DN",
+            "start": 3
+          },
+          {
+            "text": "便常规",
+            "type": "EX",
+            "start": 13
+          },
+          {
+            "text": "退烧药",
+            "type": "DC",
+            "start": 16
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "了她拔罐宝宝化痰药孩子",
+        "BIO_label": "O O B-OP I-OP O O B-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "拔罐",
+            "type": "OP",
+            "start": 2
+          },
+          {
+            "text": "化痰药",
+            "type": "DC",
+            "start": 6
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "她冷敷与头孢会",
+        "BIO_label": "O B-OP I-OP O B-DN I-DN O",
+        "entities": [
+          {
+            "text": "冷敷",
+            "type": "OP",
+            "start": 1
+          },
+          {
+            "text": "头孢",
+            "type": "DN",
+            "start": 4
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "了针灸小朋友",
+        "BIO_label": "O B-OP I-OP O O O",
+        "entities": [
+          {
+            "text": "针灸",
+            "type": "OP",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "是药物心悸的肾功能检查",
+        "BIO_label": "O O O B-SX I-SX O B-EX I-EX I-EX I-EX I-EX",
+        "entities": [
+          {
+            "text": "心悸",
+            "type": "SX",
+            "start": 3
+          },
+          {
+            "text": "肾功能检查",
+            "type": "EX",
+            "start": 6
+          }
+        ]
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "小朋友一下蒙脱石散肾功能检查",
+        "BIO_label": "O O O O O B-DN I-DN I-DN I-DN B-EX I-EX I-EX I-EX I-EX",
+        "entities": [
+          {
+            "text": "蒙脱石散",
+            "type": "DN",
+            "start": 5
+          },
+          {
+            "text": "肾功能检查",
+            "type": "EX",
+            "start": 9
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d94141": {
+    "dialogue_id": "mock_d94141",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "小孩",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "小孩按摩",
+        "BIO_label": "O O B-OP I-OP",
+        "entities": [
+          {
+            "text": "按摩",
+            "type": "OP",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "和按摩都",
+        "BIO_label": "O B-OP I-OP O",
+        "entities": [
+          {
+            "text": "按摩",
+            "type": "OP",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "小朋友便秘与理疗",
+        "BIO_label": "O O O B-SX I-SX O B-OP I-OP",
+        "entities": [
+          {
+            "text": "便秘",
+            "type": "SX",
+            "start": 3
+          },
+          {
+            "text": "理疗",
+            "type": "OP",
+            "start": 6
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "了",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "小孩输液谢谢",
+        "BIO_label": "O O B-OP I-OP O O",
+        "entities": [
+          {
+            "text": "输液",
+            "type": "OP",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "宝宝那个肺部CT也",
+        "BIO_label": "O O O O B-EX I-EX I-EX I-EX O",
+        "entities": [
+          {
+            "text": "肺部CT",
+            "type": "EX",
+            "start": 4
+          }
+        ]
+      },
+      {
+        "sentence_id": "t7",
+        "speaker": "patient",
+        "sentence": "孩子怎么输液可以止泻药早上胸片没",
+        "BIO_label": "O O O O B-OP I-OP O O B-DC I-DC I-DC O O B-EX I-EX O",
+        "entities": [
+          {
+            "text": "输液",
+            "type": "OP",
+            "start": 4
+          },
+          {
+            "text": "止泻药",
+            "type": "DC",
+            "start": 8
+          },
+          {
+            "text": "胸片",
+            "type": "EX",
+            "start": 13
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d43149": {
+    "dialogue_id": "mock_d43149",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "宝宝您好理疗这个美林谢谢",
+        "BIO_label": "O O O O B-OP I-OP O O B-DN I-DN O O",
+        "entities": [
+          {
+            "text": "理疗",
+            "type": "OP",
+            "start": 4
+          },
+          {
+            "text": "美林",
+            "type": "DN",
+            "start": 8
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "小孩都腹部B超有时候雾化",
+        "BIO_label": "O O O B-EX I-EX I-EX I-EX O O O B-OP I-OP",
+        "entities": [
+          {
+            "text": "腹部B超",
+            "type": "EX",
+            "start": 3
+          },
+          {
+            "text": "雾化",
+            "type": "OP",
+            "start": 10
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "他",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "小孩或化痰药或便秘麻烦什么流感抗原检测多少穿刺没",
+        "BIO_label": "O O O B-DC I-DC I-DC O B-SX I-SX O O O O B-EX I-EX I-EX I-EX I-EX I-EX O O B-OP I-OP O",
+        "entities": [
+          {
+            "text": "化痰药",
+            "type": "DC",
+            "start": 3
+          },
+          {
+            "text": "便秘",
+            "type": "SX",
+            "start": 7
+          },
+          {
+            "text": "流感抗原检测",
+            "type": "EX",
+            "start": 13
+          },
+          {
+            "text": "穿刺",
+            "type": "OP",
+            "start": 21
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "他流感抗原检测",
+        "BIO_label": "O B-EX I-EX I-EX I-EX I-EX I-EX",
+        "entities": [
+          {
+            "text": "流感抗原检测",
+            "type": "EX",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "或",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "或",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d51967": {
+    "dialogue_id": "mock_d51967",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "或",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "了理疗和胸部X光药房阿奇霉素现在",
+        "BIO_label": "O B-OP I-OP O B-EX I-EX I-EX I-EX O O B-DN I-DN I-DN I-DN O O",
+        "entities": [
+          {
+            "text": "理疗",
+            "type": "OP",
+            "start": 1
+          },
+          {
+            "text": "胸部X光",
+            "type": "EX",
+            "start": 4
+          },
+          {
+            "text": "阿奇霉素",
+            "type": "DN",
+            "start": 10
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "小孩",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "在没理疗那个C反应蛋白昨天",
+        "BIO_label": "O O B-OP I-OP O O B-EX I-EX I-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "理疗",
+            "type": "OP",
+            "start": 2
+          },
+          {
+            "text": "C反应蛋白",
+            "type": "EX",
+            "start": 6
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "在昨天拔罐晚上",
+        "BIO_label": "O O O B-OP I-OP O O",
+        "entities": [
+          {
+            "text": "拔罐",
+            "type": "OP",
+            "start": 3
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d21387": {
+    "dialogue_id": "mock_d21387",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "了",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "他头痛她",
+        "BIO_label": "O B-SX I-SX O",
+        "entities": [
+          {
+            "text": "头痛",
+            "type": "SX",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "他灌肠晚上",
+        "BIO_label": "O B-OP I-OP O O",
+        "entities": [
+          {
+            "text": "灌肠",
+            "type": "OP",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "与了抗生素几天什么肺部CT怎么呕吐",
+        "BIO_label": "O O B-DC I-DC I-DC O O O O B-EX I-EX I-EX I-EX O O B-SX I-SX",
+        "entities": [
+          {
+            "text": "抗生素",
+            "type": "DC",
+            "start": 2
+          },
+          {
+            "text": "肺部CT",
+            "type": "EX",
+            "start": 9
+          },
+          {
+            "text": "呕吐",
+            "type": "SX",
+            "start": 15
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d92372": {
+    "dialogue_id": "mock_d92372",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "宝宝与呼吸困难了",
+        "BIO_label": "O O O B-SX I-SX I-SX I-SX O",
+        "entities": [
+          {
+            "text": "呼吸困难",
+            "type": "SX",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "她",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "小孩",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "的益生菌不",
+        "BIO_label": "O B-DC I-DC I-DC O",
+        "entities": [
+          {
+            "text": "益生菌",
+            "type": "DC",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "有",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d81100": {
+    "dialogue_id": "mock_d81100",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "他灌肠或",
+        "BIO_label": "O B-OP I-OP O",
+        "entities": [
+          {
+            "text": "灌肠",
+            "type": "OP",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "小朋友",
+        "BIO_label": "O O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "在",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d42248": {
+    "dialogue_id": "mock_d42248",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "或了呼吸困难这个",
+        "BIO_label": "O O B-SX I-SX I-SX I-SX O O",
+        "entities": [
+          {
+            "text": "呼吸困难",
+            "type": "SX",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "小朋友",
+        "BIO_label": "O O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "或",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "有化痰药腹胀推拿小孩",
+        "BIO_label": "O B-DC I-DC I-DC B-SX I-SX B-OP I-OP O O",
+        "entities": [
+          {
+            "text": "化痰药",
+            "type": "DC",
+            "start": 1
+          },
+          {
+            "text": "腹胀",
+            "type": "SX",
+            "start": 4
+          },
+          {
+            "text": "推拿",
+            "type": "OP",
+            "start": 6
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "或",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "小朋友",
+        "BIO_label": "O O O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d82400": {
+    "dialogue_id": "mock_d82400",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "他",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "有不磷酸奥司他韦宝宝心电图",
+        "BIO_label": "O O B-DN I-DN I-DN I-DN I-DN I-DN O O B-EX I-EX I-EX",
+        "entities": [
+          {
+            "text": "磷酸奥司他韦",
+            "type": "DN",
+            "start": 2
+          },
+          {
+            "text": "心电图",
+            "type": "EX",
+            "start": 10
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "在在咳嗽的",
+        "BIO_label": "O O B-SX I-SX O",
+        "entities": [
+          {
+            "text": "咳嗽",
+            "type": "SX",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "在艾灸了孩子头孢",
+        "BIO_label": "O B-OP I-OP O O O B-DN I-DN",
+        "entities": [
+          {
+            "text": "艾灸",
+            "type": "OP",
+            "start": 1
+          },
+          {
+            "text": "头孢",
+            "type": "DN",
+            "start": 6
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d99412": {
+    "dialogue_id": "mock_d99412",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "他",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "他",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d12624": {
+    "dialogue_id": "mock_d12624",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "在理疗要新冠核酸检测几天",
+        "BIO_label": "O B-OP I-OP O B-EX I-EX I-EX I-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "理疗",
+            "type": "OP",
+            "start": 1
+          },
+          {
+            "text": "新冠核酸检测",
+            "type": "EX",
+            "start": 4
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "和早上平喘药在",
+        "BIO_label": "O O O B-DC I-DC I-DC O",
+        "entities": [
+          {
+            "text": "平喘药",
+            "type": "DC",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "是肝功能检查她小儿止咳糖浆",
+        "BIO_label": "O B-EX I-EX I-EX I-EX I-EX O B-DN I-DN I-DN I-DN I-DN I-DN",
+        "entities": [
+          {
+            "text": "肝功能检查",
+            "type": "EX",
+            "start": 1
+          },
+          {
+            "text": "小儿止咳糖浆",
+            "type": "DN",
+            "start": 7
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d45597": {
+    "dialogue_id": "mock_d45597",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "她",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "和",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "与很益生菌这个阿莫西林他",
+        "BIO_label": "O O B-DC I-DC I-DC O O B-DN I-DN I-DN I-DN O",
+        "entities": [
+          {
+            "text": "益生菌",
+            "type": "DC",
+            "start": 2
+          },
+          {
+            "text": "阿莫西林",
+            "type": "DN",
+            "start": 7
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "和中午维C银翘片多少这些肝功能检查",
+        "BIO_label": "O O O B-DN I-DN I-DN I-DN I-DN O O O O B-EX I-EX I-EX I-EX I-EX",
+        "entities": [
+          {
+            "text": "维C银翘片",
+            "type": "DN",
+            "start": 3
+          },
+          {
+            "text": "肝功能检查",
+            "type": "EX",
+            "start": 12
+          }
+        ]
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "是谢谢咽痛小朋友罗红霉素谢谢",
+        "BIO_label": "O O O B-SX I-SX O O O B-DN I-DN I-DN I-DN O O",
+        "entities": [
+          {
+            "text": "咽痛",
+            "type": "SX",
+            "start": 3
+          },
+          {
+            "text": "罗红霉素",
+            "type": "DN",
+            "start": 8
+          }
+        ]
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t7",
+        "speaker": "patient",
+        "sentence": "我超声检查",
+        "BIO_label": "O B-EX I-EX I-EX I-EX",
+        "entities": [
+          {
+            "text": "超声检查",
+            "type": "EX",
+            "start": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d71142": {
+    "dialogue_id": "mock_d71142",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "在",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "和接种",
+        "BIO_label": "O B-OP I-OP",
+        "entities": [
+          {
+            "text": "接种",
+            "type": "OP",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "宝宝头痛晚上平喘药晚上",
+        "BIO_label": "O O B-SX I-SX O O B-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "头痛",
+            "type": "SX",
+            "start": 2
+          },
+          {
+            "text": "平喘药",
+            "type": "DC",
+            "start": 6
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "是",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "他现在阿奇霉素药物",
+        "BIO_label": "O O O B-DN I-DN I-DN I-DN O O",
+        "entities": [
+          {
+            "text": "阿奇霉素",
+            "type": "DN",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "她宝宝发烧今天",
+        "BIO_label": "O O O B-SX I-SX O O",
+        "entities": [
+          {
+            "text": "发烧",
+            "type": "SX",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t7",
+        "speaker": "patient",
+        "sentence": "她冷敷心电图",
+        "BIO_label": "O B-OP I-OP B-EX I-EX I-EX",
+        "entities": [
+          {
+            "text": "冷敷",
+            "type": "OP",
+            "start": 1
+          },
+          {
+            "text": "心电图",
+            "type": "EX",
+            "start": 3
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d36495": {
+    "dialogue_id": "mock_d36495",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "和",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "宝宝输液退烧药",
+        "BIO_label": "O O B-OP I-OP B-DC I-DC I-DC",
+        "entities": [
+          {
+            "text": "输液",
+            "type": "OP",
+            "start": 2
+          },
+          {
+            "text": "退烧药",
+            "type": "DC",
+            "start": 4
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "她",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "有",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "与",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "小朋友",
+        "BIO_label": "O O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "他多久头孢在",
+        "BIO_label": "O O O B-DN I-DN O",
+        "entities": [
+          {
+            "text": "头孢",
+            "type": "DN",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t7",
+        "speaker": "patient",
+        "sentence": "小孩肾功能检查腹泻这些",
+        "BIO_label": "O O B-EX I-EX I-EX I-EX I-EX B-SX I-SX O O",
+        "entities": [
+          {
+            "text": "肾功能检查",
+            "type": "EX",
+            "start": 2
+          },
+          {
+            "text": "腹泻",
+            "type": "SX",
+            "start": 7
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d26340": {
+    "dialogue_id": "mock_d26340",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "我艾灸他",
+        "BIO_label": "O B-OP I-OP O",
+        "entities": [
+          {
+            "text": "艾灸",
+            "type": "OP",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "是咽痛",
+        "BIO_label": "O B-SX I-SX",
+        "entities": [
+          {
+            "text": "咽痛",
+            "type": "SX",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "她",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "在一直推拿",
+        "BIO_label": "O O O B-OP I-OP",
+        "entities": [
+          {
+            "text": "推拿",
+            "type": "OP",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "有肝功能检查这些",
+        "BIO_label": "O B-EX I-EX I-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "肝功能检查",
+            "type": "EX",
+            "start": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d13314": {
+    "dialogue_id": "mock_d13314",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "是",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "有",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "他",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "宝宝都胸部X光会为什么冷敷什么皮疹前天",
+        "BIO_label": "O O O B-EX I-EX I-EX I-EX O O O O B-OP I-OP O O B-SX I-SX O O",
+        "entities": [
+          {
+            "text": "胸部X光",
+            "type": "EX",
+            "start": 3
+          },
+          {
+            "text": "冷敷",
+            "type": "OP",
+            "start": 11
+          },
+          {
+            "text": "皮疹",
+            "type": "SX",
+            "start": 15
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d43709": {
+    "dialogue_id": "mock_d43709",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "小孩",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "我",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "宝宝",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "在谢谢止泻药",
+        "BIO_label": "O O O B-DC I-DC I-DC",
+        "entities": [
+          {
+            "text": "止泻药",
+            "type": "DC",
+            "start": 3
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d30987": {
+    "dialogue_id": "mock_d30987",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "孩子",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "与多少呼吸困难宝宝还小儿止咳糖浆刚才",
+        "BIO_label": "O O O B-SX I-SX I-SX I-SX O O O B-DN I-DN I-DN I-DN I-DN I-DN O O",
+        "entities": [
+          {
+            "text": "呼吸困难",
+            "type": "SX",
+            "start": 3
+          },
+          {
+            "text": "小儿止咳糖浆",
+            "type": "DN",
+            "start": 10
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "我",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "和胸闷晚上血常规",
+        "BIO_label": "O B-SX I-SX O O B-EX I-EX I-EX",
+        "entities": [
+          {
+            "text": "胸闷",
+            "type": "SX",
+            "start": 1
+          },
+          {
+            "text": "血常规",
+            "type": "EX",
+            "start": 5
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d90300": {
+    "dialogue_id": "mock_d90300",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "与",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "了",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "她新冠核酸检测护士嗓子疼",
+        "BIO_label": "O B-EX I-EX I-EX I-EX I-EX I-EX O O B-SX I-SX I-SX",
+        "entities": [
+          {
+            "text": "新冠核酸检测",
+            "type": "EX",
+            "start": 1
+          },
+          {
+            "text": "嗓子疼",
+            "type": "SX",
+            "start": 9
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "和",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d66406": {
+    "dialogue_id": "mock_d66406",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "和灌肠一下鼻塞小朋友",
+        "BIO_label": "O B-OP I-OP O O B-SX I-SX O O O",
+        "entities": [
+          {
+            "text": "灌肠",
+            "type": "OP",
+            "start": 1
+          },
+          {
+            "text": "鼻塞",
+            "type": "SX",
+            "start": 5
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "了咳嗽在",
+        "BIO_label": "O B-SX I-SX O",
+        "entities": [
+          {
+            "text": "咳嗽",
+            "type": "SX",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "和",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "孩子有时候血常规有",
+        "BIO_label": "O O O O O B-EX I-EX I-EX O",
+        "entities": [
+          {
+            "text": "血常规",
+            "type": "EX",
+            "start": 5
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "或小孩罗红霉素可以",
+        "BIO_label": "O O O B-DN I-DN I-DN I-DN O O",
+        "entities": [
+          {
+            "text": "罗红霉素",
+            "type": "DN",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "小朋友",
+        "BIO_label": "O O O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d48418": {
+    "dialogue_id": "mock_d48418",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "是",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "有",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "了",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d13906": {
+    "dialogue_id": "mock_d13906",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "有",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "小朋友新冠核酸检测",
+        "BIO_label": "O O O B-EX I-EX I-EX I-EX I-EX I-EX",
+        "entities": [
+          {
+            "text": "新冠核酸检测",
+            "type": "EX",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "他",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "他刚才艾灸可以咽痛多少",
+        "BIO_label": "O O O B-OP I-OP O O B-SX I-SX O O",
+        "entities": [
+          {
+            "text": "艾灸",
+            "type": "OP",
+            "start": 3
+          },
+          {
+            "text": "咽痛",
+            "type": "SX",
+            "start": 7
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "她",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "在",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "了",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t7",
+        "speaker": "patient",
+        "sentence": "她前天流感抗原检测刚才蒙脱石散了接种小朋友",
+        "BIO_label": "O O O B-EX I-EX I-EX I-EX I-EX I-EX O O B-DN I-DN I-DN I-DN O B-OP I-OP O O O",
+        "entities": [
+          {
+            "text": "流感抗原检测",
+            "type": "EX",
+            "start": 3
+          },
+          {
+            "text": "蒙脱石散",
+            "type": "DN",
+            "start": 11
+          },
+          {
+            "text": "接种",
+            "type": "OP",
+            "start": 16
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d14300": {
+    "dialogue_id": "mock_d14300",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "小孩",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "小孩",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "我",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "宝宝感冒药",
+        "BIO_label": "O O B-DC I-DC I-DC",
+        "entities": [
+          {
+            "text": "感冒药",
+            "type": "DC",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "宝宝输液",
+        "BIO_label": "O O B-OP I-OP",
+        "entities": [
+          {
+            "text": "输液",
+            "type": "OP",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "他这些头晕",
+        "BIO_label": "O O O B-SX I-SX",
+        "entities": [
+          {
+            "text": "头晕",
+            "type": "SX",
+            "start": 3
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d88966": {
+    "dialogue_id": "mock_d88966",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "小朋友急支糖浆药物",
+        "BIO_label": "O O O B-DN I-DN I-DN I-DN O O",
+        "entities": [
+          {
+            "text": "急支糖浆",
+            "type": "DN",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "在中成药宝宝为什么血常规没",
+        "BIO_label": "O B-DC I-DC I-DC O O O O O B-EX I-EX I-EX O",
+        "entities": [
+          {
+            "text": "中成药",
+            "type": "DC",
+            "start": 1
+          },
+          {
+            "text": "血常规",
+            "type": "EX",
+            "start": 9
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "我",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "他",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "或",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "我在理疗中午",
+        "BIO_label": "O O B-OP I-OP O O",
+        "entities": [
+          {
+            "text": "理疗",
+            "type": "OP",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "与美林",
+        "BIO_label": "O B-DN I-DN",
+        "entities": [
+          {
+            "text": "美林",
+            "type": "DN",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t7",
+        "speaker": "patient",
+        "sentence": "他昨天接种就胸闷一直阿莫西林还",
+        "BIO_label": "O O O B-OP I-OP O B-SX I-SX O O B-DN I-DN I-DN I-DN O",
+        "entities": [
+          {
+            "text": "接种",
+            "type": "OP",
+            "start": 3
+          },
+          {
+            "text": "胸闷",
+            "type": "SX",
+            "start": 6
+          },
+          {
+            "text": "阿莫西林",
+            "type": "DN",
+            "start": 10
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d85666": {
+    "dialogue_id": "mock_d85666",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "小朋友",
+        "BIO_label": "O O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "小朋友中午便秘平喘药他",
+        "BIO_label": "O O O O O B-SX I-SX B-DC I-DC I-DC O",
+        "entities": [
+          {
+            "text": "便秘",
+            "type": "SX",
+            "start": 5
+          },
+          {
+            "text": "平喘药",
+            "type": "DC",
+            "start": 7
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "或",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "他抗病毒药药品的999感冒灵宝宝血沉谢谢手术的",
+        "BIO_label": "O B-DC I-DC I-DC I-DC O O O B-DN I-DN I-DN I-DN I-DN I-DN O O B-EX I-EX O O B-OP I-OP O",
+        "entities": [
+          {
+            "text": "抗病毒药",
+            "type": "DC",
+            "start": 1
+          },
+          {
+            "text": "999感冒灵",
+            "type": "DN",
+            "start": 8
+          },
+          {
+            "text": "血沉",
+            "type": "EX",
+            "start": 16
+          },
+          {
+            "text": "手术",
+            "type": "OP",
+            "start": 20
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "宝宝请问呕吐",
+        "BIO_label": "O O O O B-SX I-SX",
+        "entities": [
+          {
+            "text": "呕吐",
+            "type": "SX",
+            "start": 4
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d36520": {
+    "dialogue_id": "mock_d36520",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "孩子急支糖浆",
+        "BIO_label": "O O B-DN I-DN I-DN I-DN",
+        "entities": [
+          {
+            "text": "急支糖浆",
+            "type": "DN",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "我",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "小朋友",
+        "BIO_label": "O O O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d15999": {
+    "dialogue_id": "mock_d15999",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "在",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "她超声检查诊所我双黄连这个一下拔罐刚才多少发烧在",
+        "BIO_label": "O B-EX I-EX I-EX I-EX O O O B-DN I-DN I-DN O O O O B-OP I-OP O O O O B-SX I-SX O",
+        "entities": [
+          {
+            "text": "超声检查",
+            "type": "EX",
+            "start": 1
+          },
+          {
+            "text": "双黄连",
+            "type": "DN",
+            "start": 8
+          },
+          {
+            "text": "拔罐",
+            "type": "OP",
+            "start": 15
+          },
+          {
+            "text": "发烧",
+            "type": "SX",
+            "start": 21
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "她",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "她",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "了",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d36883": {
+    "dialogue_id": "mock_d36883",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "与是头孢是",
+        "BIO_label": "O O B-DN I-DN O",
+        "entities": [
+          {
+            "text": "头孢",
+            "type": "DN",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "小孩有999感冒灵诊所",
+        "BIO_label": "O O O B-DN I-DN I-DN I-DN I-DN I-DN O O",
+        "entities": [
+          {
+            "text": "999感冒灵",
+            "type": "DN",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "或",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "和",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "小孩现在化痰药",
+        "BIO_label": "O O O O B-DC I-DC I-DC",
+        "entities": [
+          {
+            "text": "化痰药",
+            "type": "DC",
+            "start": 4
+          }
+        ]
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "的肺部CT",
+        "BIO_label": "O B-EX I-EX I-EX I-EX",
+        "entities": [
+          {
+            "text": "肺部CT",
+            "type": "EX",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "她",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t7",
+        "speaker": "patient",
+        "sentence": "有很中成药早上肝功能检查这些",
+        "BIO_label": "O O B-DC I-DC I-DC O O B-EX I-EX I-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "中成药",
+            "type": "DC",
+            "start": 2
+          },
+          {
+            "text": "肝功能检查",
+            "type": "EX",
+            "start": 7
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d93939": {
+    "dialogue_id": "mock_d93939",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "我在输液有",
+        "BIO_label": "O O B-OP I-OP O",
+        "entities": [
+          {
+            "text": "输液",
+            "type": "OP",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "与",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "或理疗小孩",
+        "BIO_label": "O B-OP I-OP O O",
+        "entities": [
+          {
+            "text": "理疗",
+            "type": "OP",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "宝宝",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "宝宝",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "在还复方甘草片中午那些胸闷刚才",
+        "BIO_label": "O O B-DN I-DN I-DN I-DN I-DN O O O O B-SX I-SX O O",
+        "entities": [
+          {
+            "text": "复方甘草片",
+            "type": "DN",
+            "start": 2
+          },
+          {
+            "text": "胸闷",
+            "type": "SX",
+            "start": 11
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d94215": {
+    "dialogue_id": "mock_d94215",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "和",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "是谢谢维C银翘片",
+        "BIO_label": "O O O B-DN I-DN I-DN I-DN I-DN",
+        "entities": [
+          {
+            "text": "维C银翘片",
+            "type": "DN",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "在",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "宝宝",
+        "BIO_label": "O O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d28005": {
+    "dialogue_id": "mock_d28005",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "我",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "小孩",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "孩子",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "孩子999感冒灵小朋友这个呼吸困难与",
+        "BIO_label": "O O B-DN I-DN I-DN I-DN I-DN I-DN O O O O O B-SX I-SX I-SX I-SX O",
+        "entities": [
+          {
+            "text": "999感冒灵",
+            "type": "DN",
+            "start": 2
+          },
+          {
+            "text": "呼吸困难",
+            "type": "SX",
+            "start": 13
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "的这些阿莫西林与",
+        "BIO_label": "O O O B-DN I-DN I-DN I-DN O",
+        "entities": [
+          {
+            "text": "阿莫西林",
+            "type": "DN",
+            "start": 3
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d23031": {
+    "dialogue_id": "mock_d23031",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "孩子",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "是与拔罐在",
+        "BIO_label": "O O B-OP I-OP O",
+        "entities": [
+          {
+            "text": "拔罐",
+            "type": "OP",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "与经常头痛药房",
+        "BIO_label": "O O O B-SX I-SX O O",
+        "entities": [
+          {
+            "text": "头痛",
+            "type": "SX",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "的现在急支糖浆多少怎么样化痰药昨天",
+        "BIO_label": "O O O B-DN I-DN I-DN I-DN O O O O O B-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "急支糖浆",
+            "type": "DN",
+            "start": 3
+          },
+          {
+            "text": "化痰药",
+            "type": "DC",
+            "start": 12
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "的了罗红霉素",
+        "BIO_label": "O O B-DN I-DN I-DN I-DN",
+        "entities": [
+          {
+            "text": "罗红霉素",
+            "type": "DN",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "她",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d66407": {
+    "dialogue_id": "mock_d66407",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "她",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "小朋友宝宝热敷和药品流感抗原检测几天阿奇霉素要",
+        "BIO_label": "O O O O O B-OP I-OP O O O B-EX I-EX I-EX I-EX I-EX I-EX O O B-DN I-DN I-DN I-DN O",
+        "entities": [
+          {
+            "text": "热敷",
+            "type": "OP",
+            "start": 5
+          },
+          {
+            "text": "流感抗原检测",
+            "type": "EX",
+            "start": 10
+          },
+          {
+            "text": "阿奇霉素",
+            "type": "DN",
+            "start": 18
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "与尿常规或",
+        "BIO_label": "O B-EX I-EX I-EX O",
+        "entities": [
+          {
+            "text": "尿常规",
+            "type": "EX",
+            "start": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d97746": {
+    "dialogue_id": "mock_d97746",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "和小朋友抗病毒药的",
+        "BIO_label": "O O O O B-DC I-DC I-DC I-DC O",
+        "entities": [
+          {
+            "text": "抗病毒药",
+            "type": "DC",
+            "start": 4
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "宝宝",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "我有接种",
+        "BIO_label": "O O B-OP I-OP",
+        "entities": [
+          {
+            "text": "接种",
+            "type": "OP",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "有腹胀了",
+        "BIO_label": "O B-SX I-SX O",
+        "entities": [
+          {
+            "text": "腹胀",
+            "type": "SX",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "在",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d78222": {
+    "dialogue_id": "mock_d78222",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "与",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "宝宝头晕止泻药这个医生冷敷要",
+        "BIO_label": "O O B-SX I-SX B-DC I-DC I-DC O O O O B-OP I-OP O",
+        "entities": [
+          {
+            "text": "头晕",
+            "type": "SX",
+            "start": 2
+          },
+          {
+            "text": "止泻药",
+            "type": "DC",
+            "start": 4
+          },
+          {
+            "text": "冷敷",
+            "type": "OP",
+            "start": 11
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "宝宝尿常规那个复方甘草片",
+        "BIO_label": "O O B-EX I-EX I-EX O O B-DN I-DN I-DN I-DN I-DN",
+        "entities": [
+          {
+            "text": "尿常规",
+            "type": "EX",
+            "start": 2
+          },
+          {
+            "text": "复方甘草片",
+            "type": "DN",
+            "start": 7
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "或热敷明天",
+        "BIO_label": "O B-OP I-OP O O",
+        "entities": [
+          {
+            "text": "热敷",
+            "type": "OP",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "或心悸请问",
+        "BIO_label": "O B-SX I-SX O O",
+        "entities": [
+          {
+            "text": "心悸",
+            "type": "SX",
+            "start": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d32831": {
+    "dialogue_id": "mock_d32831",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "宝宝",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "孩子",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "他",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "在",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d82886": {
+    "dialogue_id": "mock_d82886",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "有前天肾功能检查",
+        "BIO_label": "O O O B-EX I-EX I-EX I-EX I-EX",
+        "entities": [
+          {
+            "text": "肾功能检查",
+            "type": "EX",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "和他消炎药昨天医院胸片不小孩罗红霉素",
+        "BIO_label": "O O B-DC I-DC I-DC O O O O B-EX I-EX O O O B-DN I-DN I-DN I-DN",
+        "entities": [
+          {
+            "text": "消炎药",
+            "type": "DC",
+            "start": 2
+          },
+          {
+            "text": "胸片",
+            "type": "EX",
+            "start": 9
+          },
+          {
+            "text": "罗红霉素",
+            "type": "DN",
+            "start": 14
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "或维C银翘片有时候",
+        "BIO_label": "O B-DN I-DN I-DN I-DN I-DN O O O",
+        "entities": [
+          {
+            "text": "维C银翘片",
+            "type": "DN",
+            "start": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d49981": {
+    "dialogue_id": "mock_d49981",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "有",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "她或头痛平喘药有时候药物心电图我双黄连",
+        "BIO_label": "O O B-SX I-SX B-DC I-DC I-DC O O O O O B-EX I-EX I-EX O B-DN I-DN I-DN",
+        "entities": [
+          {
+            "text": "头痛",
+            "type": "SX",
+            "start": 2
+          },
+          {
+            "text": "平喘药",
+            "type": "DC",
+            "start": 4
+          },
+          {
+            "text": "心电图",
+            "type": "EX",
+            "start": 12
+          },
+          {
+            "text": "双黄连",
+            "type": "DN",
+            "start": 16
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "她这个热敷",
+        "BIO_label": "O O O B-OP I-OP",
+        "entities": [
+          {
+            "text": "热敷",
+            "type": "OP",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "了刚才止咳药在没胸片那个艾灸药品",
+        "BIO_label": "O O O B-DC I-DC I-DC O O B-EX I-EX O O B-OP I-OP O O",
+        "entities": [
+          {
+            "text": "止咳药",
+            "type": "DC",
+            "start": 3
+          },
+          {
+            "text": "胸片",
+            "type": "EX",
+            "start": 8
+          },
+          {
+            "text": "艾灸",
+            "type": "OP",
+            "start": 12
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "宝宝",
+        "BIO_label": "O O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d30353": {
+    "dialogue_id": "mock_d30353",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "在",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "或化痰药",
+        "BIO_label": "O B-DC I-DC I-DC",
+        "entities": [
+          {
+            "text": "化痰药",
+            "type": "DC",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "的艾灸与",
+        "BIO_label": "O B-OP I-OP O",
+        "entities": [
+          {
+            "text": "艾灸",
+            "type": "OP",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "宝宝",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "有药物咳嗽怎么",
+        "BIO_label": "O O O B-SX I-SX O O",
+        "entities": [
+          {
+            "text": "咳嗽",
+            "type": "SX",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "小朋友怎么样推拿可以还C反应蛋白那些",
+        "BIO_label": "O O O O O O B-OP I-OP O O O B-EX I-EX I-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "推拿",
+            "type": "OP",
+            "start": 6
+          },
+          {
+            "text": "C反应蛋白",
+            "type": "EX",
+            "start": 11
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d94795": {
+    "dialogue_id": "mock_d94795",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "有胸片药品",
+        "BIO_label": "O B-EX I-EX O O",
+        "entities": [
+          {
+            "text": "胸片",
+            "type": "EX",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "孩子食欲不振中午也益生菌怎么",
+        "BIO_label": "O O B-SX I-SX I-SX I-SX O O O B-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "食欲不振",
+            "type": "SX",
+            "start": 2
+          },
+          {
+            "text": "益生菌",
+            "type": "DC",
+            "start": 9
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "有胸闷小朋友",
+        "BIO_label": "O B-SX I-SX O O O",
+        "entities": [
+          {
+            "text": "胸闷",
+            "type": "SX",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "在",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d42285": {
+    "dialogue_id": "mock_d42285",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "她",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "小孩昨天感冒药什么发烧和",
+        "BIO_label": "O O O O B-DC I-DC I-DC O O B-SX I-SX O",
+        "entities": [
+          {
+            "text": "感冒药",
+            "type": "DC",
+            "start": 4
+          },
+          {
+            "text": "发烧",
+            "type": "SX",
+            "start": 9
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "是",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "或血常规晚上",
+        "BIO_label": "O B-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "血常规",
+            "type": "EX",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "小朋友鼻塞与雾化您好",
+        "BIO_label": "O O O B-SX I-SX O B-OP I-OP O O",
+        "entities": [
+          {
+            "text": "鼻塞",
+            "type": "SX",
+            "start": 3
+          },
+          {
+            "text": "雾化",
+            "type": "OP",
+            "start": 6
+          }
+        ]
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "和还艾灸头痛多久胸部X光药物",
+        "BIO_label": "O O B-OP I-OP B-SX I-SX O O B-EX I-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "艾灸",
+            "type": "OP",
+            "start": 2
+          },
+          {
+            "text": "头痛",
+            "type": "SX",
+            "start": 4
+          },
+          {
+            "text": "胸部X光",
+            "type": "EX",
+            "start": 8
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d88897": {
+    "dialogue_id": "mock_d88897",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "有阿奇霉素没胸闷都",
+        "BIO_label": "O B-DN I-DN I-DN I-DN O B-SX I-SX O",
+        "entities": [
+          {
+            "text": "阿奇霉素",
+            "type": "DN",
+            "start": 1
+          },
+          {
+            "text": "胸闷",
+            "type": "SX",
+            "start": 6
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "她",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "他要抗过敏药灌肠几天",
+        "BIO_label": "O O B-DC I-DC I-DC I-DC B-OP I-OP O O",
+        "entities": [
+          {
+            "text": "抗过敏药",
+            "type": "DC",
+            "start": 2
+          },
+          {
+            "text": "灌肠",
+            "type": "OP",
+            "start": 6
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "有",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "孩子",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "宝宝流感抗原检测与拔罐会经常呕吐抗病毒药",
+        "BIO_label": "O O B-EX I-EX I-EX I-EX I-EX I-EX O B-OP I-OP O O O B-SX I-SX B-DC I-DC I-DC I-DC",
+        "entities": [
+          {
+            "text": "流感抗原检测",
+            "type": "EX",
+            "start": 2
+          },
+          {
+            "text": "拔罐",
+            "type": "OP",
+            "start": 9
+          },
+          {
+            "text": "呕吐",
+            "type": "SX",
+            "start": 14
+          },
+          {
+            "text": "抗病毒药",
+            "type": "DC",
+            "start": 16
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d93159": {
+    "dialogue_id": "mock_d93159",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "小朋友",
+        "BIO_label": "O O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "孩子的新冠核酸检测发烧晚上麻烦止咳药会",
+        "BIO_label": "O O O B-EX I-EX I-EX I-EX I-EX I-EX B-SX I-SX O O O O B-DC I-DC I-DC O",
+        "entities": [
+          {
+            "text": "新冠核酸检测",
+            "type": "EX",
+            "start": 3
+          },
+          {
+            "text": "发烧",
+            "type": "SX",
+            "start": 9
+          },
+          {
+            "text": "止咳药",
+            "type": "DC",
+            "start": 15
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "她晚上腹泻妈咪爱了",
+        "BIO_label": "O O O B-SX I-SX B-DN I-DN I-DN O",
+        "entities": [
+          {
+            "text": "腹泻",
+            "type": "SX",
+            "start": 3
+          },
+          {
+            "text": "妈咪爱",
+            "type": "DN",
+            "start": 5
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "小孩针灸孩子抗生素",
+        "BIO_label": "O O B-OP I-OP O O B-DC I-DC I-DC",
+        "entities": [
+          {
+            "text": "针灸",
+            "type": "OP",
+            "start": 2
+          },
+          {
+            "text": "抗生素",
+            "type": "DC",
+            "start": 6
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "与会中成药明天双黄连",
+        "BIO_label": "O O B-DC I-DC I-DC O O B-DN I-DN I-DN",
+        "entities": [
+          {
+            "text": "中成药",
+            "type": "DC",
+            "start": 2
+          },
+          {
+            "text": "双黄连",
+            "type": "DN",
+            "start": 7
+          }
+        ]
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "了一直感冒药为什么",
+        "BIO_label": "O O O B-DC I-DC I-DC O O O",
+        "entities": [
+          {
+            "text": "感冒药",
+            "type": "DC",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "或",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d96398": {
+    "dialogue_id": "mock_d96398",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "小孩",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "在流鼻涕他多久按摩现在平喘药或复方甘草片",
+        "BIO_label": "O B-SX I-SX I-SX O O O B-OP I-OP O O B-DC I-DC I-DC O B-DN I-DN I-DN I-DN I-DN",
+        "entities": [
+          {
+            "text": "流鼻涕",
+            "type": "SX",
+            "start": 1
+          },
+          {
+            "text": "按摩",
+            "type": "OP",
+            "start": 7
+          },
+          {
+            "text": "平喘药",
+            "type": "DC",
+            "start": 11
+          },
+          {
+            "text": "复方甘草片",
+            "type": "DN",
+            "start": 15
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "与",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "孩子",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "和",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "孩子中午推拿可以",
+        "BIO_label": "O O O O B-OP I-OP O O",
+        "entities": [
+          {
+            "text": "推拿",
+            "type": "OP",
+            "start": 4
+          }
+        ]
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "有",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d14447": {
+    "dialogue_id": "mock_d14447",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "他",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "了这些乏力",
+        "BIO_label": "O O O B-SX I-SX",
+        "entities": [
+          {
+            "text": "乏力",
+            "type": "SX",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "与",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d84496": {
+    "dialogue_id": "mock_d84496",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "小朋友",
+        "BIO_label": "O O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "或",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "了",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "有流感抗原检测要罗红霉素有时候推拿还",
+        "BIO_label": "O B-EX I-EX I-EX I-EX I-EX I-EX O B-DN I-DN I-DN I-DN O O O B-OP I-OP O",
+        "entities": [
+          {
+            "text": "流感抗原检测",
+            "type": "EX",
+            "start": 1
+          },
+          {
+            "text": "罗红霉素",
+            "type": "DN",
+            "start": 8
+          },
+          {
+            "text": "推拿",
+            "type": "OP",
+            "start": 15
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "或",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "我",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "小朋友",
+        "BIO_label": "O O O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d79168": {
+    "dialogue_id": "mock_d79168",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "宝宝",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "与便常规多少",
+        "BIO_label": "O B-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "便常规",
+            "type": "EX",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "和",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "与今天阿奇霉素那些医生尿常规",
+        "BIO_label": "O O O B-DN I-DN I-DN I-DN O O O O B-EX I-EX I-EX",
+        "entities": [
+          {
+            "text": "阿奇霉素",
+            "type": "DN",
+            "start": 3
+          },
+          {
+            "text": "尿常规",
+            "type": "EX",
+            "start": 11
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "是理疗刚才",
+        "BIO_label": "O B-OP I-OP O O",
+        "entities": [
+          {
+            "text": "理疗",
+            "type": "OP",
+            "start": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d88850": {
+    "dialogue_id": "mock_d88850",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "或",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "或与按摩麻烦咳嗽小朋友",
+        "BIO_label": "O O B-OP I-OP O O B-SX I-SX O O O",
+        "entities": [
+          {
+            "text": "按摩",
+            "type": "OP",
+            "start": 2
+          },
+          {
+            "text": "咳嗽",
+            "type": "SX",
+            "start": 6
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "她",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d56186": {
+    "dialogue_id": "mock_d56186",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "宝宝热敷他",
+        "BIO_label": "O O B-OP I-OP O",
+        "entities": [
+          {
+            "text": "热敷",
+            "type": "OP",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "小朋友中成药呼吸困难这些医生肝功能检查或晚上布洛芬",
+        "BIO_label": "O O O B-DC I-DC I-DC B-SX I-SX I-SX I-SX O O O O B-EX I-EX I-EX I-EX I-EX O O O B-DN I-DN I-DN",
+        "entities": [
+          {
+            "text": "中成药",
+            "type": "DC",
+            "start": 3
+          },
+          {
+            "text": "呼吸困难",
+            "type": "SX",
+            "start": 6
+          },
+          {
+            "text": "肝功能检查",
+            "type": "EX",
+            "start": 14
+          },
+          {
+            "text": "布洛芬",
+            "type": "DN",
+            "start": 22
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "孩子心电图",
+        "BIO_label": "O O B-EX I-EX I-EX",
+        "entities": [
+          {
+            "text": "心电图",
+            "type": "EX",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "了小儿止咳糖浆的我推拿还",
+        "BIO_label": "O B-DN I-DN I-DN I-DN I-DN I-DN O O B-OP I-OP O",
+        "entities": [
+          {
+            "text": "小儿止咳糖浆",
+            "type": "DN",
+            "start": 1
+          },
+          {
+            "text": "推拿",
+            "type": "OP",
+            "start": 9
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "小朋友今天平喘药晚上阿莫西林医院",
+        "BIO_label": "O O O O O B-DC I-DC I-DC O O B-DN I-DN I-DN I-DN O O",
+        "entities": [
+          {
+            "text": "平喘药",
+            "type": "DC",
+            "start": 5
+          },
+          {
+            "text": "阿莫西林",
+            "type": "DN",
+            "start": 10
+          }
+        ]
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "孩子",
+        "BIO_label": "O O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d25936": {
+    "dialogue_id": "mock_d25936",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "宝宝那个抗过敏药",
+        "BIO_label": "O O O O B-DC I-DC I-DC I-DC",
+        "entities": [
+          {
+            "text": "抗过敏药",
+            "type": "DC",
+            "start": 4
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "宝宝",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "孩子",
+        "BIO_label": "O O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d60716": {
+    "dialogue_id": "mock_d60716",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "或头孢都那个乏力现在",
+        "BIO_label": "O B-DN I-DN O O O B-SX I-SX O O",
+        "entities": [
+          {
+            "text": "头孢",
+            "type": "DN",
+            "start": 1
+          },
+          {
+            "text": "乏力",
+            "type": "SX",
+            "start": 6
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "她",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "宝宝",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "是医院乏力几天这些C反应蛋白化痰药或",
+        "BIO_label": "O O O B-SX I-SX O O O O B-EX I-EX I-EX I-EX I-EX B-DC I-DC I-DC O",
+        "entities": [
+          {
+            "text": "乏力",
+            "type": "SX",
+            "start": 3
+          },
+          {
+            "text": "C反应蛋白",
+            "type": "EX",
+            "start": 9
+          },
+          {
+            "text": "化痰药",
+            "type": "DC",
+            "start": 14
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "在小儿止咳糖浆",
+        "BIO_label": "O B-DN I-DN I-DN I-DN I-DN I-DN",
+        "entities": [
+          {
+            "text": "小儿止咳糖浆",
+            "type": "DN",
+            "start": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d40279": {
+    "dialogue_id": "mock_d40279",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "和刚才感冒药也",
+        "BIO_label": "O O O B-DC I-DC I-DC O",
+        "entities": [
+          {
+            "text": "感冒药",
+            "type": "DC",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "有999感冒灵",
+        "BIO_label": "O B-DN I-DN I-DN I-DN I-DN I-DN",
+        "entities": [
+          {
+            "text": "999感冒灵",
+            "type": "DN",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "的发烧或",
+        "BIO_label": "O B-SX I-SX O",
+        "entities": [
+          {
+            "text": "发烧",
+            "type": "SX",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "了刚才心悸了",
+        "BIO_label": "O O O B-SX I-SX O",
+        "entities": [
+          {
+            "text": "心悸",
+            "type": "SX",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "了刚才维C银翘片经常",
+        "BIO_label": "O O O B-DN I-DN I-DN I-DN I-DN O O",
+        "entities": [
+          {
+            "text": "维C银翘片",
+            "type": "DN",
+            "start": 3
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d12609": {
+    "dialogue_id": "mock_d12609",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "有",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "我",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "和是抗过敏药我",
+        "BIO_label": "O O B-DC I-DC I-DC I-DC O",
+        "entities": [
+          {
+            "text": "抗过敏药",
+            "type": "DC",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "小孩双黄连能",
+        "BIO_label": "O O B-DN I-DN I-DN O",
+        "entities": [
+          {
+            "text": "双黄连",
+            "type": "DN",
+            "start": 2
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d46047": {
+    "dialogue_id": "mock_d46047",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "小孩妈咪爱就刚才流鼻涕",
+        "BIO_label": "O O B-DN I-DN I-DN O O O B-SX I-SX I-SX",
+        "entities": [
+          {
+            "text": "妈咪爱",
+            "type": "DN",
+            "start": 2
+          },
+          {
+            "text": "流鼻涕",
+            "type": "SX",
+            "start": 8
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "在消炎药恶心孩子",
+        "BIO_label": "O B-DC I-DC I-DC B-SX I-SX O O",
+        "entities": [
+          {
+            "text": "消炎药",
+            "type": "DC",
+            "start": 1
+          },
+          {
+            "text": "恶心",
+            "type": "SX",
+            "start": 4
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "与C反应蛋白有时候",
+        "BIO_label": "O B-EX I-EX I-EX I-EX I-EX O O O",
+        "entities": [
+          {
+            "text": "C反应蛋白",
+            "type": "EX",
+            "start": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d63724": {
+    "dialogue_id": "mock_d63724",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "小孩平喘药我",
+        "BIO_label": "O O B-DC I-DC I-DC O",
+        "entities": [
+          {
+            "text": "平喘药",
+            "type": "DC",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "或是抗生素或肝功能检查多少",
+        "BIO_label": "O O B-DC I-DC I-DC O B-EX I-EX I-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "抗生素",
+            "type": "DC",
+            "start": 2
+          },
+          {
+            "text": "肝功能检查",
+            "type": "EX",
+            "start": 6
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "孩子",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "她",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "小孩",
+        "BIO_label": "O O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d86472": {
+    "dialogue_id": "mock_d86472",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "宝宝罗红霉素您好心电图就",
+        "BIO_label": "O O B-DN I-DN I-DN I-DN O O B-EX I-EX I-EX O",
+        "entities": [
+          {
+            "text": "罗红霉素",
+            "type": "DN",
+            "start": 2
+          },
+          {
+            "text": "心电图",
+            "type": "EX",
+            "start": 8
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "和食欲不振麻烦她C反应蛋白可以",
+        "BIO_label": "O B-SX I-SX I-SX I-SX O O O B-EX I-EX I-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "食欲不振",
+            "type": "SX",
+            "start": 1
+          },
+          {
+            "text": "C反应蛋白",
+            "type": "EX",
+            "start": 8
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "宝宝",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "小孩退烧药昨天新冠核酸检测这些",
+        "BIO_label": "O O B-DC I-DC I-DC O O B-EX I-EX I-EX I-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "退烧药",
+            "type": "DC",
+            "start": 2
+          },
+          {
+            "text": "新冠核酸检测",
+            "type": "EX",
+            "start": 7
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "或",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "有",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "小孩C反应蛋白今天与恶心为什么",
+        "BIO_label": "O O B-EX I-EX I-EX I-EX I-EX O O O B-SX I-SX O O O",
+        "entities": [
+          {
+            "text": "C反应蛋白",
+            "type": "EX",
+            "start": 2
+          },
+          {
+            "text": "恶心",
+            "type": "SX",
+            "start": 10
+          }
+        ]
+      },
+      {
+        "sentence_id": "t7",
+        "speaker": "patient",
+        "sentence": "和按摩刚才什么血沉便秘她",
+        "BIO_label": "O B-OP I-OP O O O O B-EX I-EX B-SX I-SX O",
+        "entities": [
+          {
+            "text": "按摩",
+            "type": "OP",
+            "start": 1
+          },
+          {
+            "text": "血沉",
+            "type": "EX",
+            "start": 7
+          },
+          {
+            "text": "便秘",
+            "type": "SX",
+            "start": 9
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d72447": {
+    "dialogue_id": "mock_d72447",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "她",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "她很针灸能抗病毒药前天发烧怎么诊所血常规可以",
+        "BIO_label": "O O B-OP I-OP O B-DC I-DC I-DC I-DC O O B-SX I-SX O O O O B-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "针灸",
+            "type": "OP",
+            "start": 2
+          },
+          {
+            "text": "抗病毒药",
+            "type": "DC",
+            "start": 5
+          },
+          {
+            "text": "发烧",
+            "type": "SX",
+            "start": 11
+          },
+          {
+            "text": "血常规",
+            "type": "EX",
+            "start": 17
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "她",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "或很维C银翘片一直艾灸怎么",
+        "BIO_label": "O O B-DN I-DN I-DN I-DN I-DN O O B-OP I-OP O O",
+        "entities": [
+          {
+            "text": "维C银翘片",
+            "type": "DN",
+            "start": 2
+          },
+          {
+            "text": "艾灸",
+            "type": "OP",
+            "start": 9
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "的也胸部X光明天消炎药刚才",
+        "BIO_label": "O O B-EX I-EX I-EX I-EX O O B-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "胸部X光",
+            "type": "EX",
+            "start": 2
+          },
+          {
+            "text": "消炎药",
+            "type": "DC",
+            "start": 8
+          }
+        ]
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "在",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "她",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d28948": {
+    "dialogue_id": "mock_d28948",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "宝宝",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "我麻烦流感抗原检测您好",
+        "BIO_label": "O O O B-EX I-EX I-EX I-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "流感抗原检测",
+            "type": "EX",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "了",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d72148": {
+    "dialogue_id": "mock_d72148",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "我要咽痛",
+        "BIO_label": "O O B-SX I-SX",
+        "entities": [
+          {
+            "text": "咽痛",
+            "type": "SX",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "小孩多久嗓子疼经常",
+        "BIO_label": "O O O O B-SX I-SX I-SX O O",
+        "entities": [
+          {
+            "text": "嗓子疼",
+            "type": "SX",
+            "start": 4
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "小朋友肺部CT我",
+        "BIO_label": "O O O B-EX I-EX I-EX I-EX O",
+        "entities": [
+          {
+            "text": "肺部CT",
+            "type": "EX",
+            "start": 3
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d16484": {
+    "dialogue_id": "mock_d16484",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "我什么感冒药",
+        "BIO_label": "O O O B-DC I-DC I-DC",
+        "entities": [
+          {
+            "text": "感冒药",
+            "type": "DC",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "小孩接种",
+        "BIO_label": "O O B-OP I-OP",
+        "entities": [
+          {
+            "text": "接种",
+            "type": "OP",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "的嗓子疼",
+        "BIO_label": "O B-SX I-SX I-SX",
+        "entities": [
+          {
+            "text": "嗓子疼",
+            "type": "SX",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "他",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "小朋友",
+        "BIO_label": "O O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "的C反应蛋白都退烧药或为什么灌肠",
+        "BIO_label": "O B-EX I-EX I-EX I-EX I-EX O B-DC I-DC I-DC O O O O B-OP I-OP",
+        "entities": [
+          {
+            "text": "C反应蛋白",
+            "type": "EX",
+            "start": 1
+          },
+          {
+            "text": "退烧药",
+            "type": "DC",
+            "start": 7
+          },
+          {
+            "text": "灌肠",
+            "type": "OP",
+            "start": 14
+          }
+        ]
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "有",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t7",
+        "speaker": "patient",
+        "sentence": "和会灌肠为什么有时候发烧一下",
+        "BIO_label": "O O B-OP I-OP O O O O O O B-SX I-SX O O",
+        "entities": [
+          {
+            "text": "灌肠",
+            "type": "OP",
+            "start": 2
+          },
+          {
+            "text": "发烧",
+            "type": "SX",
+            "start": 10
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d28433": {
+    "dialogue_id": "mock_d28433",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "的药房止咳药医生",
+        "BIO_label": "O O O B-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "止咳药",
+            "type": "DC",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "的止咳药今天",
+        "BIO_label": "O B-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "止咳药",
+            "type": "DC",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "了小孩抗生素或",
+        "BIO_label": "O O O B-DC I-DC I-DC O",
+        "entities": [
+          {
+            "text": "抗生素",
+            "type": "DC",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "是雾化要美林还肺部CT",
+        "BIO_label": "O B-OP I-OP O B-DN I-DN O B-EX I-EX I-EX I-EX",
+        "entities": [
+          {
+            "text": "雾化",
+            "type": "OP",
+            "start": 1
+          },
+          {
+            "text": "美林",
+            "type": "DN",
+            "start": 4
+          },
+          {
+            "text": "肺部CT",
+            "type": "EX",
+            "start": 7
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "我谢谢流感抗原检测医生",
+        "BIO_label": "O O O B-EX I-EX I-EX I-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "流感抗原检测",
+            "type": "EX",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "是按摩都今天消炎药她",
+        "BIO_label": "O B-OP I-OP O O O B-DC I-DC I-DC O",
+        "entities": [
+          {
+            "text": "按摩",
+            "type": "OP",
+            "start": 1
+          },
+          {
+            "text": "消炎药",
+            "type": "DC",
+            "start": 6
+          }
+        ]
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t7",
+        "speaker": "patient",
+        "sentence": "的复方甘草片这个药品抗生素与",
+        "BIO_label": "O B-DN I-DN I-DN I-DN I-DN O O O O B-DC I-DC I-DC O",
+        "entities": [
+          {
+            "text": "复方甘草片",
+            "type": "DN",
+            "start": 1
+          },
+          {
+            "text": "抗生素",
+            "type": "DC",
+            "start": 10
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d43665": {
+    "dialogue_id": "mock_d43665",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "她要流鼻涕",
+        "BIO_label": "O O B-SX I-SX I-SX",
+        "entities": [
+          {
+            "text": "流鼻涕",
+            "type": "SX",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "是",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "和",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "在维C银翘片诊所",
+        "BIO_label": "O B-DN I-DN I-DN I-DN I-DN O O",
+        "entities": [
+          {
+            "text": "维C银翘片",
+            "type": "DN",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "她",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d91491": {
+    "dialogue_id": "mock_d91491",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "孩子",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "我还平喘药就血沉孩子双黄连是",
+        "BIO_label": "O O B-DC I-DC I-DC O B-EX I-EX O O B-DN I-DN I-DN O",
+        "entities": [
+          {
+            "text": "平喘药",
+            "type": "DC",
+            "start": 2
+          },
+          {
+            "text": "血沉",
+            "type": "EX",
+            "start": 6
+          },
+          {
+            "text": "双黄连",
+            "type": "DN",
+            "start": 10
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "有",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "孩子新冠核酸检测药品呼吸困难药物",
+        "BIO_label": "O O B-EX I-EX I-EX I-EX I-EX I-EX O O B-SX I-SX I-SX I-SX O O",
+        "entities": [
+          {
+            "text": "新冠核酸检测",
+            "type": "EX",
+            "start": 2
+          },
+          {
+            "text": "呼吸困难",
+            "type": "SX",
+            "start": 10
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "小孩",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "小朋友",
+        "BIO_label": "O O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "小朋友",
+        "BIO_label": "O O O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d62593": {
+    "dialogue_id": "mock_d62593",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "小朋友",
+        "BIO_label": "O O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "小孩针灸那个超声检查",
+        "BIO_label": "O O B-OP I-OP O O B-EX I-EX I-EX I-EX",
+        "entities": [
+          {
+            "text": "针灸",
+            "type": "OP",
+            "start": 2
+          },
+          {
+            "text": "超声检查",
+            "type": "EX",
+            "start": 6
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "小孩",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "她刚才穿刺",
+        "BIO_label": "O O O B-OP I-OP",
+        "entities": [
+          {
+            "text": "穿刺",
+            "type": "OP",
+            "start": 3
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d21991": {
+    "dialogue_id": "mock_d21991",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "小朋友",
+        "BIO_label": "O O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "孩子他拔罐那个感冒药孩子他呕吐",
+        "BIO_label": "O O O B-OP I-OP O O B-DC I-DC I-DC O O O B-SX I-SX",
+        "entities": [
+          {
+            "text": "拔罐",
+            "type": "OP",
+            "start": 3
+          },
+          {
+            "text": "感冒药",
+            "type": "DC",
+            "start": 7
+          },
+          {
+            "text": "呕吐",
+            "type": "SX",
+            "start": 13
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "的谢谢抗生素那个",
+        "BIO_label": "O O O B-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "抗生素",
+            "type": "DC",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "或有心电图能",
+        "BIO_label": "O O B-EX I-EX I-EX O",
+        "entities": [
+          {
+            "text": "心电图",
+            "type": "EX",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "小朋友",
+        "BIO_label": "O O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "他阿奇霉素多少",
+        "BIO_label": "O B-DN I-DN I-DN I-DN O O",
+        "entities": [
+          {
+            "text": "阿奇霉素",
+            "type": "DN",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "我她雾化妈咪爱很",
+        "BIO_label": "O O B-OP I-OP B-DN I-DN I-DN O",
+        "entities": [
+          {
+            "text": "雾化",
+            "type": "OP",
+            "start": 2
+          },
+          {
+            "text": "妈咪爱",
+            "type": "DN",
+            "start": 4
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d73059": {
+    "dialogue_id": "mock_d73059",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "了",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "孩子",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "小朋友",
+        "BIO_label": "O O O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d13836": {
+    "dialogue_id": "mock_d13836",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "的医生中成药一直鼻塞",
+        "BIO_label": "O O O B-DC I-DC I-DC O O B-SX I-SX",
+        "entities": [
+          {
+            "text": "中成药",
+            "type": "DC",
+            "start": 3
+          },
+          {
+            "text": "鼻塞",
+            "type": "SX",
+            "start": 8
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "在医院急支糖浆还",
+        "BIO_label": "O O O B-DN I-DN I-DN I-DN O",
+        "entities": [
+          {
+            "text": "急支糖浆",
+            "type": "DN",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "是",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "的中成药为什么腹胀他",
+        "BIO_label": "O B-DC I-DC I-DC O O O B-SX I-SX O",
+        "entities": [
+          {
+            "text": "中成药",
+            "type": "DC",
+            "start": 1
+          },
+          {
+            "text": "腹胀",
+            "type": "SX",
+            "start": 7
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "或",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d57773": {
+    "dialogue_id": "mock_d57773",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "是没消炎药怎么样宝宝布洛芬",
+        "BIO_label": "O O B-DC I-DC I-DC O O O O O B-DN I-DN I-DN",
+        "entities": [
+          {
+            "text": "消炎药",
+            "type": "DC",
+            "start": 2
+          },
+          {
+            "text": "布洛芬",
+            "type": "DN",
+            "start": 10
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "他头晕中午推拿多少",
+        "BIO_label": "O B-SX I-SX O O B-OP I-OP O O",
+        "entities": [
+          {
+            "text": "头晕",
+            "type": "SX",
+            "start": 1
+          },
+          {
+            "text": "推拿",
+            "type": "OP",
+            "start": 5
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "有现在止泻药昨天流感抗原检测",
+        "BIO_label": "O O O B-DC I-DC I-DC O O B-EX I-EX I-EX I-EX I-EX I-EX",
+        "entities": [
+          {
+            "text": "止泻药",
+            "type": "DC",
+            "start": 3
+          },
+          {
+            "text": "流感抗原检测",
+            "type": "EX",
+            "start": 8
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "的早上嗓子疼肾功能检查或",
+        "BIO_label": "O O O B-SX I-SX I-SX B-EX I-EX I-EX I-EX I-EX O",
+        "entities": [
+          {
+            "text": "嗓子疼",
+            "type": "SX",
+            "start": 3
+          },
+          {
+            "text": "肾功能检查",
+            "type": "EX",
+            "start": 6
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d88717": {
+    "dialogue_id": "mock_d88717",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "和肺部CT谢谢药品雾化有",
+        "BIO_label": "O B-EX I-EX I-EX I-EX O O O O B-OP I-OP O",
+        "entities": [
+          {
+            "text": "肺部CT",
+            "type": "EX",
+            "start": 1
+          },
+          {
+            "text": "雾化",
+            "type": "OP",
+            "start": 9
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "在",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "孩子",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "了",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "我了腹泻也",
+        "BIO_label": "O O B-SX I-SX O",
+        "entities": [
+          {
+            "text": "腹泻",
+            "type": "SX",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "与",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d36201": {
+    "dialogue_id": "mock_d36201",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "与",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "在罗红霉素",
+        "BIO_label": "O B-DN I-DN I-DN I-DN",
+        "entities": [
+          {
+            "text": "罗红霉素",
+            "type": "DN",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "了",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "在益生菌和心电图怎么样会妈咪爱皮疹多少",
+        "BIO_label": "O B-DC I-DC I-DC O B-EX I-EX I-EX O O O O B-DN I-DN I-DN B-SX I-SX O O",
+        "entities": [
+          {
+            "text": "益生菌",
+            "type": "DC",
+            "start": 1
+          },
+          {
+            "text": "心电图",
+            "type": "EX",
+            "start": 5
+          },
+          {
+            "text": "妈咪爱",
+            "type": "DN",
+            "start": 12
+          },
+          {
+            "text": "皮疹",
+            "type": "SX",
+            "start": 15
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "小朋友药物按摩现在",
+        "BIO_label": "O O O O O B-OP I-OP O O",
+        "entities": [
+          {
+            "text": "按摩",
+            "type": "OP",
+            "start": 5
+          }
+        ]
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "小朋友双黄连麻烦",
+        "BIO_label": "O O O B-DN I-DN I-DN O O",
+        "entities": [
+          {
+            "text": "双黄连",
+            "type": "DN",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "和",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t7",
+        "speaker": "patient",
+        "sentence": "他",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d76911": {
+    "dialogue_id": "mock_d76911",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "宝宝",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "他这个胸片",
+        "BIO_label": "O O O B-EX I-EX",
+        "entities": [
+          {
+            "text": "胸片",
+            "type": "EX",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "是",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d62913": {
+    "dialogue_id": "mock_d62913",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "有感冒药刚才",
+        "BIO_label": "O B-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "感冒药",
+            "type": "DC",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "的消炎药",
+        "BIO_label": "O B-DC I-DC I-DC",
+        "entities": [
+          {
+            "text": "消炎药",
+            "type": "DC",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "他血沉多少",
+        "BIO_label": "O B-EX I-EX O O",
+        "entities": [
+          {
+            "text": "血沉",
+            "type": "EX",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "或",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "和也小儿止咳糖浆",
+        "BIO_label": "O O B-DN I-DN I-DN I-DN I-DN I-DN",
+        "entities": [
+          {
+            "text": "小儿止咳糖浆",
+            "type": "DN",
+            "start": 2
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d26609": {
+    "dialogue_id": "mock_d26609",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "了双黄连有时候",
+        "BIO_label": "O B-DN I-DN I-DN O O O",
+        "entities": [
+          {
+            "text": "双黄连",
+            "type": "DN",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "是什么胸部X光",
+        "BIO_label": "O O O B-EX I-EX I-EX I-EX",
+        "entities": [
+          {
+            "text": "胸部X光",
+            "type": "EX",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "他",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "和维C银翘片或",
+        "BIO_label": "O B-DN I-DN I-DN I-DN I-DN O",
+        "entities": [
+          {
+            "text": "维C银翘片",
+            "type": "DN",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "小孩妈咪爱",
+        "BIO_label": "O O B-DN I-DN I-DN",
+        "entities": [
+          {
+            "text": "妈咪爱",
+            "type": "DN",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "了明天止泻药头晕为什么",
+        "BIO_label": "O O O B-DC I-DC I-DC B-SX I-SX O O O",
+        "entities": [
+          {
+            "text": "止泻药",
+            "type": "DC",
+            "start": 3
+          },
+          {
+            "text": "头晕",
+            "type": "SX",
+            "start": 6
+          }
+        ]
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "了",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t7",
+        "speaker": "patient",
+        "sentence": "小孩穿刺是心悸多久",
+        "BIO_label": "O O B-OP I-OP O B-SX I-SX O O",
+        "entities": [
+          {
+            "text": "穿刺",
+            "type": "OP",
+            "start": 2
+          },
+          {
+            "text": "心悸",
+            "type": "SX",
+            "start": 5
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d45428": {
+    "dialogue_id": "mock_d45428",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "在一直接种为什么",
+        "BIO_label": "O O O B-OP I-OP O O O",
+        "entities": [
+          {
+            "text": "接种",
+            "type": "OP",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "小朋友多久冷敷",
+        "BIO_label": "O O O O O B-OP I-OP",
+        "entities": [
+          {
+            "text": "冷敷",
+            "type": "OP",
+            "start": 5
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "与麻烦血沉也刚才退烧药了",
+        "BIO_label": "O O O B-EX I-EX O O O B-DC I-DC I-DC O",
+        "entities": [
+          {
+            "text": "血沉",
+            "type": "EX",
+            "start": 3
+          },
+          {
+            "text": "退烧药",
+            "type": "DC",
+            "start": 8
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "宝宝雾化医生抗病毒药刚才",
+        "BIO_label": "O O B-OP I-OP O O B-DC I-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "雾化",
+            "type": "OP",
+            "start": 2
+          },
+          {
+            "text": "抗病毒药",
+            "type": "DC",
+            "start": 6
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "的那些发烧您好",
+        "BIO_label": "O O O B-SX I-SX O O",
+        "entities": [
+          {
+            "text": "发烧",
+            "type": "SX",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "在是妈咪爱请问",
+        "BIO_label": "O O B-DN I-DN I-DN O O",
+        "entities": [
+          {
+            "text": "妈咪爱",
+            "type": "DN",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "了晚上腹泻怎么样",
+        "BIO_label": "O O O B-SX I-SX O O O",
+        "entities": [
+          {
+            "text": "腹泻",
+            "type": "SX",
+            "start": 3
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d60095": {
+    "dialogue_id": "mock_d60095",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "小朋友",
+        "BIO_label": "O O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "与小朋友急支糖浆刚才",
+        "BIO_label": "O O O O B-DN I-DN I-DN I-DN O O",
+        "entities": [
+          {
+            "text": "急支糖浆",
+            "type": "DN",
+            "start": 4
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "与",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "与尿常规这个",
+        "BIO_label": "O B-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "尿常规",
+            "type": "EX",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "在",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "或抗生素怎么样接种一下心悸",
+        "BIO_label": "O B-DC I-DC I-DC O O O B-OP I-OP O O B-SX I-SX",
+        "entities": [
+          {
+            "text": "抗生素",
+            "type": "DC",
+            "start": 1
+          },
+          {
+            "text": "接种",
+            "type": "OP",
+            "start": 7
+          },
+          {
+            "text": "心悸",
+            "type": "SX",
+            "start": 11
+          }
+        ]
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "小朋友",
+        "BIO_label": "O O O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d80722": {
+    "dialogue_id": "mock_d80722",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "宝宝罗红霉素为什么还手术今天",
+        "BIO_label": "O O B-DN I-DN I-DN I-DN O O O O B-OP I-OP O O",
+        "entities": [
+          {
+            "text": "罗红霉素",
+            "type": "DN",
+            "start": 2
+          },
+          {
+            "text": "手术",
+            "type": "OP",
+            "start": 10
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "的这个抗过敏药",
+        "BIO_label": "O O O B-DC I-DC I-DC I-DC",
+        "entities": [
+          {
+            "text": "抗过敏药",
+            "type": "DC",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "和",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "了我灌肠有时候",
+        "BIO_label": "O O B-OP I-OP O O O",
+        "entities": [
+          {
+            "text": "灌肠",
+            "type": "OP",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "是输液的中成药明天",
+        "BIO_label": "O B-OP I-OP O B-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "输液",
+            "type": "OP",
+            "start": 1
+          },
+          {
+            "text": "中成药",
+            "type": "DC",
+            "start": 4
+          }
+        ]
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "是妈咪爱今天",
+        "BIO_label": "O B-DN I-DN I-DN O O",
+        "entities": [
+          {
+            "text": "妈咪爱",
+            "type": "DN",
+            "start": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d39418": {
+    "dialogue_id": "mock_d39418",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "我",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "小孩",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "小朋友雾化多少医院腹部B超这个",
+        "BIO_label": "O O O B-OP I-OP O O O O B-EX I-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "雾化",
+            "type": "OP",
+            "start": 3
+          },
+          {
+            "text": "腹部B超",
+            "type": "EX",
+            "start": 9
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "和会心电图晚上",
+        "BIO_label": "O O B-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "心电图",
+            "type": "EX",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "小朋友怎么血常规这些会发烧是",
+        "BIO_label": "O O O O O B-EX I-EX I-EX O O O B-SX I-SX O",
+        "entities": [
+          {
+            "text": "血常规",
+            "type": "EX",
+            "start": 5
+          },
+          {
+            "text": "发烧",
+            "type": "SX",
+            "start": 11
+          }
+        ]
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d99687": {
+    "dialogue_id": "mock_d99687",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "他",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "他",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "她",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "的奥司他韦也新冠核酸检测与",
+        "BIO_label": "O B-DN I-DN I-DN I-DN O B-EX I-EX I-EX I-EX I-EX I-EX O",
+        "entities": [
+          {
+            "text": "奥司他韦",
+            "type": "DN",
+            "start": 1
+          },
+          {
+            "text": "新冠核酸检测",
+            "type": "EX",
+            "start": 6
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "他",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "或还化痰药刚才头孢医生的拔罐",
+        "BIO_label": "O O B-DC I-DC I-DC O O B-DN I-DN O O O B-OP I-OP",
+        "entities": [
+          {
+            "text": "化痰药",
+            "type": "DC",
+            "start": 2
+          },
+          {
+            "text": "头孢",
+            "type": "DN",
+            "start": 7
+          },
+          {
+            "text": "拔罐",
+            "type": "OP",
+            "start": 12
+          }
+        ]
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "我那些磷酸奥司他韦与",
+        "BIO_label": "O O O B-DN I-DN I-DN I-DN I-DN I-DN O",
+        "entities": [
+          {
+            "text": "磷酸奥司他韦",
+            "type": "DN",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t7",
+        "speaker": "patient",
+        "sentence": "小朋友",
+        "BIO_label": "O O O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d91288": {
+    "dialogue_id": "mock_d91288",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "孩子",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "了",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "是",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "小孩",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "小孩",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d20691": {
+    "dialogue_id": "mock_d20691",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "宝宝999感冒灵",
+        "BIO_label": "O O B-DN I-DN I-DN I-DN I-DN I-DN",
+        "entities": [
+          {
+            "text": "999感冒灵",
+            "type": "DN",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "在鼻塞或",
+        "BIO_label": "O B-SX I-SX O",
+        "entities": [
+          {
+            "text": "鼻塞",
+            "type": "SX",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "小朋友",
+        "BIO_label": "O O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "有益生菌",
+        "BIO_label": "O B-DC I-DC I-DC",
+        "entities": [
+          {
+            "text": "益生菌",
+            "type": "DC",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "她",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d56204": {
+    "dialogue_id": "mock_d56204",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "孩子雾化还她嗓子疼那个奥司他韦都",
+        "BIO_label": "O O B-OP I-OP O O B-SX I-SX I-SX O O B-DN I-DN I-DN I-DN O",
+        "entities": [
+          {
+            "text": "雾化",
+            "type": "OP",
+            "start": 2
+          },
+          {
+            "text": "嗓子疼",
+            "type": "SX",
+            "start": 6
+          },
+          {
+            "text": "奥司他韦",
+            "type": "DN",
+            "start": 11
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "是",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "我抗病毒药可以理疗很",
+        "BIO_label": "O B-DC I-DC I-DC I-DC O O B-OP I-OP O",
+        "entities": [
+          {
+            "text": "抗病毒药",
+            "type": "DC",
+            "start": 1
+          },
+          {
+            "text": "理疗",
+            "type": "OP",
+            "start": 7
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "小孩",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "孩子头痛孩子",
+        "BIO_label": "O O B-SX I-SX O O",
+        "entities": [
+          {
+            "text": "头痛",
+            "type": "SX",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "或",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t7",
+        "speaker": "patient",
+        "sentence": "在了发烧",
+        "BIO_label": "O O B-SX I-SX",
+        "entities": [
+          {
+            "text": "发烧",
+            "type": "SX",
+            "start": 2
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d15676": {
+    "dialogue_id": "mock_d15676",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "与护士恶心早上",
+        "BIO_label": "O O O B-SX I-SX O O",
+        "entities": [
+          {
+            "text": "恶心",
+            "type": "SX",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "孩子",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "他皮疹前天很新冠核酸检测医生",
+        "BIO_label": "O B-SX I-SX O O O B-EX I-EX I-EX I-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "皮疹",
+            "type": "SX",
+            "start": 1
+          },
+          {
+            "text": "新冠核酸检测",
+            "type": "EX",
+            "start": 6
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "宝宝",
+        "BIO_label": "O O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d70623": {
+    "dialogue_id": "mock_d70623",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "孩子",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "和",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "和多少输液",
+        "BIO_label": "O O O B-OP I-OP",
+        "entities": [
+          {
+            "text": "输液",
+            "type": "OP",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "小朋友药物中成药",
+        "BIO_label": "O O O O O B-DC I-DC I-DC",
+        "entities": [
+          {
+            "text": "中成药",
+            "type": "DC",
+            "start": 5
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "了肾功能检查有穿刺",
+        "BIO_label": "O B-EX I-EX I-EX I-EX I-EX O B-OP I-OP",
+        "entities": [
+          {
+            "text": "肾功能检查",
+            "type": "EX",
+            "start": 1
+          },
+          {
+            "text": "穿刺",
+            "type": "OP",
+            "start": 7
+          }
+        ]
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "宝宝",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d91667": {
+    "dialogue_id": "mock_d91667",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "有",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "与益生菌护士",
+        "BIO_label": "O B-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "益生菌",
+            "type": "DC",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "是",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d87029": {
+    "dialogue_id": "mock_d87029",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "和",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "在益生菌怎么",
+        "BIO_label": "O B-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "益生菌",
+            "type": "DC",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "的多久布洛芬那个肾功能检查",
+        "BIO_label": "O O O B-DN I-DN I-DN O O B-EX I-EX I-EX I-EX I-EX",
+        "entities": [
+          {
+            "text": "布洛芬",
+            "type": "DN",
+            "start": 3
+          },
+          {
+            "text": "肾功能检查",
+            "type": "EX",
+            "start": 8
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "我",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "她在抗过敏药能",
+        "BIO_label": "O O B-DC I-DC I-DC I-DC O",
+        "entities": [
+          {
+            "text": "抗过敏药",
+            "type": "DC",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "他止泻药有怎么穿刺都流感抗原检测了罗红霉素",
+        "BIO_label": "O B-DC I-DC I-DC O O O B-OP I-OP O B-EX I-EX I-EX I-EX I-EX I-EX O B-DN I-DN I-DN I-DN",
+        "entities": [
+          {
+            "text": "止泻药",
+            "type": "DC",
+            "start": 1
+          },
+          {
+            "text": "穿刺",
+            "type": "OP",
+            "start": 7
+          },
+          {
+            "text": "流感抗原检测",
+            "type": "EX",
+            "start": 10
+          },
+          {
+            "text": "罗红霉素",
+            "type": "DN",
+            "start": 17
+          }
+        ]
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "或",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t7",
+        "speaker": "patient",
+        "sentence": "宝宝胸部X光谢谢多少罗红霉素他谢谢止泻药经常",
+        "BIO_label": "O O B-EX I-EX I-EX I-EX O O O O B-DN I-DN I-DN I-DN O O O B-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "胸部X光",
+            "type": "EX",
+            "start": 2
+          },
+          {
+            "text": "罗红霉素",
+            "type": "DN",
+            "start": 10
+          },
+          {
+            "text": "止泻药",
+            "type": "DC",
+            "start": 17
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d33047": {
+    "dialogue_id": "mock_d33047",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "小孩",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "宝宝一直抗病毒药也",
+        "BIO_label": "O O O O B-DC I-DC I-DC I-DC O",
+        "entities": [
+          {
+            "text": "抗病毒药",
+            "type": "DC",
+            "start": 4
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "我",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "我",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "了",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "孩子",
+        "BIO_label": "O O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d77579": {
+    "dialogue_id": "mock_d77579",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "孩子的便常规就",
+        "BIO_label": "O O O B-EX I-EX I-EX O",
+        "entities": [
+          {
+            "text": "便常规",
+            "type": "EX",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "和",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "宝宝",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "和麻烦消炎药",
+        "BIO_label": "O O O B-DC I-DC I-DC",
+        "entities": [
+          {
+            "text": "消炎药",
+            "type": "DC",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "她",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d58930": {
+    "dialogue_id": "mock_d58930",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "小朋友",
+        "BIO_label": "O O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "是胸部X光",
+        "BIO_label": "O B-EX I-EX I-EX I-EX",
+        "entities": [
+          {
+            "text": "胸部X光",
+            "type": "EX",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "小朋友抗过敏药一下便秘就",
+        "BIO_label": "O O O B-DC I-DC I-DC I-DC O O B-SX I-SX O",
+        "entities": [
+          {
+            "text": "抗过敏药",
+            "type": "DC",
+            "start": 3
+          },
+          {
+            "text": "便秘",
+            "type": "SX",
+            "start": 9
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "他",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "他",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "是她肾功能检查现在在抗过敏药也",
+        "BIO_label": "O O B-EX I-EX I-EX I-EX I-EX O O O B-DC I-DC I-DC I-DC O",
+        "entities": [
+          {
+            "text": "肾功能检查",
+            "type": "EX",
+            "start": 2
+          },
+          {
+            "text": "抗过敏药",
+            "type": "DC",
+            "start": 10
+          }
+        ]
+      },
+      {
+        "sentence_id": "t7",
+        "speaker": "patient",
+        "sentence": "或",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d85932": {
+    "dialogue_id": "mock_d85932",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "和",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "她孩子手术药房",
+        "BIO_label": "O O O B-OP I-OP O O",
+        "entities": [
+          {
+            "text": "手术",
+            "type": "OP",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "宝宝",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "是布洛芬孩子",
+        "BIO_label": "O B-DN I-DN I-DN O O",
+        "entities": [
+          {
+            "text": "布洛芬",
+            "type": "DN",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "有",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "孩子",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "是",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t7",
+        "speaker": "patient",
+        "sentence": "孩子退烧药宝宝",
+        "BIO_label": "O O B-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "退烧药",
+            "type": "DC",
+            "start": 2
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d25168": {
+    "dialogue_id": "mock_d25168",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "孩子",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "与了中成药小孩",
+        "BIO_label": "O O B-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "中成药",
+            "type": "DC",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "宝宝",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "小孩和针灸怎么样胸部X光很",
+        "BIO_label": "O O O B-OP I-OP O O O B-EX I-EX I-EX I-EX O",
+        "entities": [
+          {
+            "text": "针灸",
+            "type": "OP",
+            "start": 3
+          },
+          {
+            "text": "胸部X光",
+            "type": "EX",
+            "start": 8
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "和",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "宝宝",
+        "BIO_label": "O O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d96052": {
+    "dialogue_id": "mock_d96052",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "她",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "是护士化痰药",
+        "BIO_label": "O O O B-DC I-DC I-DC",
+        "entities": [
+          {
+            "text": "化痰药",
+            "type": "DC",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "与C反应蛋白什么",
+        "BIO_label": "O B-EX I-EX I-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "C反应蛋白",
+            "type": "EX",
+            "start": 1
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "孩子流感抗原检测麻烦",
+        "BIO_label": "O O B-EX I-EX I-EX I-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "流感抗原检测",
+            "type": "EX",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "在",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "了",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t6",
+        "speaker": "doctor",
+        "sentence": "与",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d73832": {
+    "dialogue_id": "mock_d73832",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "孩子新冠核酸检测谢谢",
+        "BIO_label": "O O B-EX I-EX I-EX I-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "新冠核酸检测",
+            "type": "EX",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "与我接种护士抗生素什么",
+        "BIO_label": "O O B-OP I-OP O O B-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "接种",
+            "type": "OP",
+            "start": 2
+          },
+          {
+            "text": "抗生素",
+            "type": "DC",
+            "start": 6
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "小朋友",
+        "BIO_label": "O O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "小孩有流感抗原检测几天",
+        "BIO_label": "O O O B-EX I-EX I-EX I-EX I-EX I-EX O O",
+        "entities": [
+          {
+            "text": "流感抗原检测",
+            "type": "EX",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "与",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t5",
+        "speaker": "patient",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d94602": {
+    "dialogue_id": "mock_d94602",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "孩子",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "了什么手术刚才",
+        "BIO_label": "O O O B-OP I-OP O O",
+        "entities": [
+          {
+            "text": "手术",
+            "type": "OP",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "宝宝头晕没",
+        "BIO_label": "O O B-SX I-SX O",
+        "entities": [
+          {
+            "text": "头晕",
+            "type": "SX",
+            "start": 2
+          }
+        ]
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "孩子",
+        "BIO_label": "O O",
+        "entities": []
+      }
+    ]
+  },
+  "mock_d41074": {
+    "dialogue_id": "mock_d41074",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "有双黄连是流鼻涕他",
+        "BIO_label": "O B-DN I-DN I-DN O B-SX I-SX I-SX O",
+        "entities": [
+          {
+            "text": "双黄连",
+            "type": "DN",
+            "start": 1
+          },
+          {
+            "text": "流鼻涕",
+            "type": "SX",
+            "start": 5
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "我胸闷布洛芬她C反应蛋白怎么样",
+        "BIO_label": "O B-SX I-SX B-DN I-DN I-DN O B-EX I-EX I-EX I-EX I-EX O O O",
+        "entities": [
+          {
+            "text": "胸闷",
+            "type": "SX",
+            "start": 1
+          },
+          {
+            "text": "布洛芬",
+            "type": "DN",
+            "start": 3
+          },
+          {
+            "text": "C反应蛋白",
+            "type": "EX",
+            "start": 7
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "小孩",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "的请问输液谢谢",
+        "BIO_label": "O O O B-OP I-OP O O",
+        "entities": [
+          {
+            "text": "输液",
+            "type": "OP",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "有呼吸困难药物",
+        "BIO_label": "O B-SX I-SX I-SX I-SX O O",
+        "entities": [
+          {
+            "text": "呼吸困难",
+            "type": "SX",
+            "start": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d75609": {
+    "dialogue_id": "mock_d75609",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "孩子",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "和昨天中成药诊所",
+        "BIO_label": "O O O B-DC I-DC I-DC O O",
+        "entities": [
+          {
+            "text": "中成药",
+            "type": "DC",
+            "start": 3
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "的",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "他经常布洛芬多久发烧有时候",
+        "BIO_label": "O O O B-DN I-DN I-DN O O B-SX I-SX O O O",
+        "entities": [
+          {
+            "text": "布洛芬",
+            "type": "DN",
+            "start": 3
+          },
+          {
+            "text": "发烧",
+            "type": "SX",
+            "start": 8
+          }
+        ]
+      }
+    ]
+  },
+  "mock_d34470": {
+    "dialogue_id": "mock_d34470",
+    "dialogue": [
+      {
+        "sentence_id": "t0",
+        "speaker": "doctor",
+        "sentence": "宝宝麻烦心电图",
+        "BIO_label": "O O O O B-EX I-EX I-EX",
+        "entities": [
+          {
+            "text": "心电图",
+            "type": "EX",
+            "start": 4
+          }
+        ]
+      },
+      {
+        "sentence_id": "t1",
+        "speaker": "patient",
+        "sentence": "的现在化痰药一下阿奇霉素和或便常规",
+        "BIO_label": "O O O B-DC I-DC I-DC O O B-DN I-DN I-DN I-DN O O B-EX I-EX I-EX",
+        "entities": [
+          {
+            "text": "化痰药",
+            "type": "DC",
+            "start": 3
+          },
+          {
+            "text": "阿奇霉素",
+            "type": "DN",
+            "start": 8
+          },
+          {
+            "text": "便常规",
+            "type": "EX",
+            "start": 14
+          }
+        ]
+      },
+      {
+        "sentence_id": "t2",
+        "speaker": "doctor",
+        "sentence": "小孩",
+        "BIO_label": "O O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t3",
+        "speaker": "patient",
+        "sentence": "有",
+        "BIO_label": "O",
+        "entities": []
+      },
+      {
+        "sentence_id": "t4",
+        "speaker": "doctor",
+        "sentence": "在的止泻药在",
+        "BIO_label": "O O B-DC I-DC I-DC O",
+        "entities": [
+          {
+            "text": "止泻药",
+            "type": "DC",
+            "start": 2
+          }
+        ]
+      }
+    ]
+  }
+}

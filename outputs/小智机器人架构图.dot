@@ -1,0 +1,108 @@
+digraph 小智机器人架构图 {
+    rankdir=TB;
+    splines=ortho;
+    nodesep=0.6;
+    ranksep=0.8;
+    node [shape=box, style="rounded,filled", fontname="WenQuanYi Micro Hei", fontsize=11];
+    edge [fontname="WenQuanYi Micro Hei", fontsize=9];
+
+    // 标题区域（用HTML标签）
+    title [label="小智机器人现象级升级方案 产品架构图\n一核一座三飞轮", shape=plaintext, fontsize=16, fontcolor="#2C3E50"];
+
+    // 顶层：一核
+    subgraph cluster_core {
+        label="一内核：新课间AI创造实践引擎";
+        style=filled;
+        color="#E8F5E9";
+        node [fillcolor="#4CAF50", fontcolor=white, width=3.5];
+        core_ai_create [label="AI创造实践平台\n（AI手画图 · 拍照画图 · 语音生图 · AI视频 · AI写诗 · AI写作文 · 古诗配画 · 科学幻想画 · 校园海报 · 未来校园设计）"];
+    }
+
+    // 左侧：学生端五大入口
+    subgraph cluster_student {
+        label="学生端 · 五大一级入口";
+        style=filled;
+        color="#E3F2FD";
+        node [fillcolor="#1976D2", fontcolor=white, width=2.8];
+
+        entry1 [label="① AI创作\n（第一入口，整合所有创作功能）"];
+        entry2 [label="② 作品广场\n（点赞·画同款·班级展厅·热门榜）"];
+        entry3 [label="③ 问问小智\n（DeepSeek·AI科学·AI健康·校园问答）"];
+        entry4 [label="④ 小智伙伴\n（百变小智·角色扮演·成就装扮）"];
+        entry5 [label="⑤ 成长连接\n（联系家长·联系老师·心情驿站·心意卡）"];
+    }
+
+    // 中间：三个飞轮
+    subgraph cluster_flywheel {
+        label="三飞轮 / 螺旋";
+        style=filled;
+        color="#FFF3E0";
+        node [fillcolor="#FF9800", fontcolor=white, width=2.8];
+
+        fw1 [label="飞轮一：创作飞轮\n创作→展示→点赞→画同款→再创作→作品沉淀"];
+        fw2 [label="飞轮二：问答飞轮\n提问→DeepSeek回答→推荐追问→生成作品/海报/知识卡→收藏展示"];
+        fw3 [label="飞轮三：成果飞轮\n学生作品→班级榜单→学校作品展→家长触达→月报生成→校长汇报→扩点复制"];
+    }
+
+    // 右侧：校长驾驶舱
+    subgraph cluster_admin {
+        label="校方端 · 校长数字育人成果驾驶舱";
+        style=filled;
+        color="#FCE4EC";
+        node [fillcolor="#C2185B", fontcolor=white, width=2.8];
+
+        dash1 [label="新课间活力看板"];
+        dash2 [label="AI创造实践看板"];
+        dash3 [label="AI素养成长看板"];
+        dash4 [label="班级与年级参与看板"];
+        dash5 [label="家校触达看板"];
+        dash6 [label="学校成果资产中心\n（月报·PPT·公众号·汇报材料）"];
+    }
+
+    // 一基座
+    subgraph cluster_base {
+        label="一基座：校长数字育人成果展示";
+        style=filled;
+        color="#F3E5F5";
+        node [fillcolor="#7B1FA2", fontcolor=white, width=3.2];
+        base [label="证明设备被使用 + 证明AI教育落地\n+ 证明学生成长 + 证明空间激活\n+ 家长感知 + 自动生成汇报材料"];
+    }
+
+    // 连接关系
+    edge [color="#333333", dir=both, arrowhead=normal, arrowsize=0.8];
+
+    // 入口 -> 核心
+    entry1 -> core_ai_create [label="创作驱动", color="#4CAF50", penwidth=2];
+    entry2 -> core_ai_create [label="作品沉淀", color="#4CAF50", penwidth=2];
+    entry3 -> core_ai_create [label="探索转化", color="#4CAF50", penwidth=2];
+    entry4 -> core_ai_create [label="情感激励", color="#4CAF50", penwidth=2];
+    entry5 -> core_ai_create [label="成长连接", color="#4CAF50", penwidth=2];
+
+    // 核心 -> 飞轮
+    core_ai_create -> fw1 [label="AI画图/创作", color="#FF9800", penwidth=2];
+    core_ai_create -> fw2 [label="DeepSeek问答", color="#FF9800", penwidth=2];
+    core_ai_create -> fw3 [label="作品+数据", color="#FF9800", penwidth=2];
+
+    // 飞轮 -> 驾驶舱
+    fw1 -> dash2 [label="作品数据", color="#C2185B", penwidth=1.5];
+    fw1 -> dash3 [label="素养数据", color="#C2185B", penwidth=1.5];
+    fw2 -> dash3 [label="探索数据", color="#C2185B", penwidth=1.5];
+    fw3 -> dash4 [label="班级数据", color="#C2185B", penwidth=1.5];
+    fw3 -> dash5 [label="家校数据", color="#C2185B", penwidth=1.5];
+    fw3 -> dash6 [label="成果汇总", color="#C2185B", penwidth=1.5];
+    fw1 -> dash1 [label="活跃数据", color="#C2185B", penwidth=1.5];
+
+    // 驾驶舱 -> 基座
+    {rank=same; dash1;dash2;dash3;dash4;dash5;dash6;}
+    dash1 -> base [style=dashed, color="#7B1FA2", arrowhead=none];
+    dash2 -> base [style=dashed, color="#7B1FA2", arrowhead=none];
+    dash3 -> base [style=dashed, color="#7B1FA2", arrowhead=none];
+    dash4 -> base [style=dashed, color="#7B1FA2", arrowhead=none];
+    dash5 -> base [style=dashed, color="#7B1FA2", arrowhead=none];
+    dash6 -> base [style=dashed, color="#7B1FA2", arrowhead=none];
+
+    // 基座 -> 成果输出
+    base -> output [label="校长买单 / 区域复制", color="#7B1FA2", penwidth=2.5, style=bold];
+
+    output [label="商业闭环\n续费 · 扩点 · 区域复制", shape=ellipse, fillcolor="#7B1FA2", fontcolor=white, width=2.5];
+}

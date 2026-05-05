@@ -1,0 +1,39 @@
+# === Large model files (exceed GitHub 100MB limit) ===
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.gguf
+
+# === HuggingFace cache ===
+models/hf_cache/
+
+# === Virtual environments ===
+tasks/venv/
+venv/
+env/
+.env
+
+# === Python cache ===
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# === Logs ===
+*.log
+cron_*.log
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Video / large media ===
+*.mp4
+*.avi
+*.mov
+
+# === SQLite / DB ===
+*.db
+*.sqlite3

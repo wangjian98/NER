@@ -1,0 +1,110 @@
+{
+  "Statistical-FewShot": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "total_tp": 190.0,
+    "total_fp": 0.0,
+    "total_fn": 0.0,
+    "train_time": 0.009602069854736328,
+    "per_type": {
+      "SX": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "DN": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "DC": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "EX": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "OP": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  "CharTransf-Proto (5w1s)": {
+    "precision": 0.2904,
+    "recall": 0.2904,
+    "f1": 0.2904,
+    "total_tp": 726.0,
+    "total_fp": 1774.0,
+    "total_fn": 1774.0,
+    "train_time": 0.0,
+    "per_type": {
+      "SX": {
+        "precision": 0.22761194029850745,
+        "recall": 0.122,
+        "f1": 0.15885416666666666
+      },
+      "DN": {
+        "precision": 0.21746031746031746,
+        "recall": 0.274,
+        "f1": 0.2424778761061947
+      },
+      "DC": {
+        "precision": 0.4159592529711375,
+        "recall": 0.49,
+        "f1": 0.44995408631772266
+      },
+      "EX": {
+        "precision": 0.24076607387140903,
+        "recall": 0.352,
+        "f1": 0.28594638505280257
+      },
+      "OP": {
+        "precision": 0.37943262411347517,
+        "recall": 0.214,
+        "f1": 0.27365728900255754
+      }
+    }
+  },
+  "CharTransf-Proto (5w5s)": {
+    "precision": 0.4252,
+    "recall": 0.4252,
+    "f1": 0.4252,
+    "total_tp": 1063.0,
+    "total_fp": 1437.0,
+    "total_fn": 1437.0,
+    "train_time": 0.0,
+    "per_type": {
+      "SX": {
+        "precision": 0.37467700258397935,
+        "recall": 0.29,
+        "f1": 0.3269447576099211
+      },
+      "DN": {
+        "precision": 0.28488372093023256,
+        "recall": 0.294,
+        "f1": 0.28937007874015747
+      },
+      "DC": {
+        "precision": 0.5487179487179488,
+        "recall": 0.642,
+        "f1": 0.5917050691244239
+      },
+      "EX": {
+        "precision": 0.4714285714285714,
+        "recall": 0.462,
+        "f1": 0.4666666666666666
+      },
+      "OP": {
+        "precision": 0.41954022988505746,
+        "recall": 0.438,
+        "f1": 0.4285714285714286
+      }
+    }
+  }
+}
